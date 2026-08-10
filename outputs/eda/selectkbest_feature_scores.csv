@@ -1,0 +1,54 @@
+Rank,Feature,TransformedFeature,FScore,PValue,SelectedTop15
+1,BudgetUtilization,num__BudgetUtilization,620.9426856025553,1.5589808252205675e-89,True
+2,BurnRateIndex,num__BurnRateIndex,620.9426856025553,1.5589808252205675e-89,True
+3,ForecastConsumptionPct,num__ForecastConsumptionPct,616.2192876270035,4.472188349148338e-89,True
+4,ContextName_Emergency,cat__ContextName_Emergency,62.107083865431015,2.070476685780332e-14,True
+5,ActualSpendYTD,num__ActualSpendYTD,47.845787655023145,1.424681753001787e-11,True
+6,AvgMonthlySpend,num__AvgMonthlySpend,47.845787655023145,1.424681753001787e-11,True
+7,RemainingBudget,num__RemainingBudget,47.13541624026547,1.9831698550909916e-11,True
+8,PriorPeriodSpend,num__PriorPeriodSpend,37.9046923823519,1.5327222074448606e-09,True
+9,PeriodSpend,num__PeriodSpend,32.472996569042415,2.0732335397417748e-08,True
+10,BudgetRevisionPct,num__BudgetRevisionPct,32.159722789722736,2.412040963456617e-08,True
+11,EffectiveBudget,num__EffectiveBudget,21.475524910595002,4.584633382855599e-06,True
+12,NOForecast,num__NOForecast,21.200982705107794,5.259330607217674e-06,True
+13,ContextName_Fragile,cat__ContextName_Fragile,15.275684383685878,0.0001057853275821041,True
+14,FundingType_Child Sponsorship,cat__FundingType_Child Sponsorship,12.805415530629837,0.00037949535805369383,True
+15,ProjectDuration,num__ProjectDuration,12.133082962069915,0.0005390979882596999,True
+16,RegionName_Latin America & Caribbean,cat__RegionName_Latin America & Caribbean,11.471607344395593,0.0007627165428076121,False
+17,ProgramName_Livelihoods,cat__ProgramName_Livelihoods,11.437376898979098,0.0007765711144180459,False
+18,ContextName_Development,cat__ContextName_Development,10.317625976826736,0.001403083092064685,False
+19,FundingType_Disaster Response,cat__FundingType_Disaster Response,8.41932005837652,0.003877264844247882,False
+20,ProjectProgressPct,num__ProjectProgressPct,6.774938728993742,0.009520843226574028,False
+21,ProgramName_Early Childhood Development,cat__ProgramName_Early Childhood Development,6.694553145869674,0.009953570284437703,False
+22,RegionName_Middle East & Eastern Europe,cat__RegionName_Middle East & Eastern Europe,4.474686837823718,0.03489741901570629,False
+23,SectorName_Livelihoods,cat__SectorName_Livelihoods,3.1893724890115718,0.074728026939589,False
+24,SectorName_Education,cat__SectorName_Education,3.078608156832378,0.07994459094846013,False
+25,RegionName_East Asia,cat__RegionName_East Asia,2.7943393480912904,0.09522719122823863,False
+26,ProgramName_Climate Resilience,cat__ProgramName_Climate Resilience,2.6948915898771175,0.10130292613949136,False
+27,ProgramName_Sponsorship Operations,cat__ProgramName_Sponsorship Operations,2.402675479664321,0.12176444607694968,False
+28,ProgramName_Faith & Development,cat__ProgramName_Faith & Development,1.7071994233568004,0.19195342187551467,False
+29,FundingType_Grants,cat__FundingType_Grants,1.6905361603222635,0.19413293518653776,False
+30,ProjectAgeYears,num__ProjectAgeYears,1.6434745185467672,0.20044710168665142,False
+31,ProgramName_Disaster Risk Reduction,cat__ProgramName_Disaster Risk Reduction,1.4948103255446323,0.22205107049204129,False
+32,RegionName_East Africa,cat__RegionName_East Africa,1.4460098380857362,0.22974186717208062,False
+33,RegionName_South Asia & Pacific,cat__RegionName_South Asia & Pacific,1.1798555733899623,0.27791194336671315,False
+34,ForecastVariance,num__ForecastVariance,0.925132159612502,0.33659875049038507,False
+35,ForecastVariancePct,num__ForecastVariancePct,0.7964199560876498,0.37259778210894456,False
+36,SectorName_WASH,cat__SectorName_WASH,0.7319662077740889,0.3926588642969292,False
+37,ProgramName_WASH,cat__ProgramName_WASH,0.7319662077740889,0.3926588642969292,False
+38,SectorName_Child Protection,cat__SectorName_Child Protection,0.6308922553894478,0.4274073117201975,False
+39,SectorName_Advocacy,cat__SectorName_Advocacy,0.575148393256481,0.4485797776749959,False
+40,ProgramName_Emergency Response,cat__ProgramName_Emergency Response,0.5721332002176205,0.4497708663660062,False
+41,RegionName_Southern Africa,cat__RegionName_Southern Africa,0.4086852393808369,0.5229321128043544,False
+42,FundingType_Private Non-Sponsorship,cat__FundingType_Private Non-Sponsorship,0.2791632591690227,0.5974860128933785,False
+43,ProgramName_Child Protection,cat__ProgramName_Child Protection,0.27060914232293165,0.603155083396074,False
+44,SpendChangePct,num__SpendChangePct,0.26604398282040975,0.6062273054579671,False
+45,RegionName_West Africa,cat__RegionName_West Africa,0.2429695949937693,0.6222871994208395,False
+46,ProgramName_Gender Equality,cat__ProgramName_Gender Equality,0.20822088731113764,0.6483647788864657,False
+47,ProgramName_Education,cat__ProgramName_Education,0.2028272928312107,0.6526447393012851,False
+48,SectorName_Health & Nutrition,cat__SectorName_Health & Nutrition,0.16342170845738369,0.6861994752475346,False
+49,ProgramName_Health & Nutrition,cat__ProgramName_Health & Nutrition,0.16342170845738369,0.6861994752475346,False
+50,ProgramName_Economic Development,cat__ProgramName_Economic Development,0.12163799966779136,0.7274123913923038,False
+51,ProgramName_Community Development,cat__ProgramName_Community Development,0.07085292649350322,0.7902093351049361,False
+52,SectorName_Disaster Response,cat__SectorName_Disaster Response,0.06447890563632003,0.7996569946306982,False
+53,ProgramName_Advocacy,cat__ProgramName_Advocacy,0.03523529685917324,0.8511800734232436,False

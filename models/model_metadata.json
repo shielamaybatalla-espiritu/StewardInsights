@@ -1,0 +1,69 @@
+{
+    "target": "FinancialHealth",
+    "numeric_features": [
+        "EffectiveBudget",
+        "ActualSpendYTD",
+        "BudgetUtilization",
+        "RemainingBudget",
+        "NOForecast",
+        "ForecastVariance",
+        "ForecastVariancePct",
+        "BudgetRevisionPct",
+        "PeriodSpend",
+        "PriorPeriodSpend",
+        "AvgMonthlySpend",
+        "SpendChangePct",
+        "ForecastConsumptionPct",
+        "MonthsElapsed",
+        "MonthsRemaining",
+        "BurnRateIndex",
+        "ProjectAgeYears",
+        "ProjectDuration",
+        "ProjectProgressPct"
+    ],
+    "categorical_features": [
+        "RegionName",
+        "ContextName",
+        "FundingType",
+        "ProgramName",
+        "SectorName"
+    ],
+    "feature_columns": [
+        "EffectiveBudget",
+        "ActualSpendYTD",
+        "BudgetUtilization",
+        "RemainingBudget",
+        "NOForecast",
+        "ForecastVariance",
+        "ForecastVariancePct",
+        "BudgetRevisionPct",
+        "PeriodSpend",
+        "PriorPeriodSpend",
+        "AvgMonthlySpend",
+        "SpendChangePct",
+        "ForecastConsumptionPct",
+        "MonthsElapsed",
+        "MonthsRemaining",
+        "BurnRateIndex",
+        "ProjectAgeYears",
+        "ProjectDuration",
+        "ProjectProgressPct",
+        "RegionName",
+        "ContextName",
+        "FundingType",
+        "ProgramName",
+        "SectorName"
+    ],
+    "class_order": [
+        "On Track",
+        "Needs Review",
+        "High Financial Risk"
+    ],
+    "train_years": [
+        2022,
+        2023,
+        2024
+    ],
+    "test_year": 2025,
+    "best_model": "Random Forest"
+}

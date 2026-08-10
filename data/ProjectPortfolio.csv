@@ -1,0 +1,451 @@
+ProjectNumber,ProjectName,OfficeCode,OfficeName,RegionCode,RegionName,ContextCode,ContextName,SupportOfficeCode,SupportOfficeName,FundingCode,FundingType,ProgramCode,ProgramName,SectorCode,SectorName,ProjectStartFY,ProjectEndFY,ProjectDuration
+100001,Burundi Child Protection Partnership,BDIO,Burundi,EARO,East Africa,FRG,Fragile,KORO,Korea,F003,Private Non-Sponsorship,PRG004,Child Protection,S4001,Child Protection,2025,2025,1
+100002,Burundi Child Protection Programme,BDIO,Burundi,EARO,East Africa,FRG,Fragile,USAO,United States,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2023,2025,3
+100003,Burundi Climate Resilience Initiative,BDIO,Burundi,EARO,East Africa,FRG,Fragile,SGPO,Singapore,F004,Disaster Response,PRG014,Climate Resilience,S6001,Disaster Response,2025,2025,1
+100004,Burundi Sponsorship Operations Resilience Programme,BDIO,Burundi,EARO,East Africa,FRG,Fragile,USAO,United States,F001,Child Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2024,2028,5
+100005,Burundi Climate Resilience Development Initiative,BDIO,Burundi,EARO,East Africa,FRG,Fragile,JPNO,Japan,F004,Disaster Response,PRG014,Climate Resilience,S6001,Disaster Response,2023,2023,1
+100006,Burundi Community Development Programme,BDIO,Burundi,EARO,East Africa,FRG,Fragile,KORO,Korea,F002,Grants,PRG008,Community Development,S5001,Livelihoods,2024,2025,2
+100007,Ethiopia Climate Resilience Strengthening Project,ETHO,Ethiopia,EARO,East Africa,EMR,Emergency,CANO,Canada,F003,Private Non-Sponsorship,PRG014,Climate Resilience,S6001,Disaster Response,2024,2025,2
+100008,Ethiopia Child Protection Community Project,ETHO,Ethiopia,EARO,East Africa,EMR,Emergency,DEUO,Germany,F003,Private Non-Sponsorship,PRG004,Child Protection,S4001,Child Protection,2023,2025,3
+100009,Ethiopia Emergency Response Partnership,ETHO,Ethiopia,EARO,East Africa,EMR,Emergency,USAO,United States,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2026,2028,3
+100010,Ethiopia Disaster Risk Reduction Strengthening Project,ETHO,Ethiopia,EARO,East Africa,EMR,Emergency,AUSO,Australia,F002,Grants,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2023,2023,1
+100011,Ethiopia Faith & Development Community Project,ETHO,Ethiopia,EARO,East Africa,EMR,Emergency,KORO,Korea,F002,Grants,PRG012,Faith & Development,S7001,Advocacy,2022,2022,1
+100012,Ethiopia Faith & Development Partnership,ETHO,Ethiopia,EARO,East Africa,EMR,Emergency,CANO,Canada,F002,Grants,PRG012,Faith & Development,S7001,Advocacy,2026,2028,3
+100013,Ethiopia Child Protection Development Initiative,ETHO,Ethiopia,EARO,East Africa,EMR,Emergency,DEUO,Germany,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2026,2028,3
+100014,Kenya Advocacy Impact Partnership,KENO,Kenya,EARO,East Africa,DEV,Development,UKOO,United Kingdom,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2022,2022,1
+100015,Kenya Education Impact Partnership,KENO,Kenya,EARO,East Africa,DEV,Development,AUSO,Australia,F001,Child Sponsorship,PRG001,Education,S1001,Education,2022,2026,5
+100016,Kenya Gender Equality Community Project,KENO,Kenya,EARO,East Africa,DEV,Development,DEUO,Germany,F001,Child Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2023,2027,5
+100017,Kenya Child Protection Resilience Programme,KENO,Kenya,EARO,East Africa,DEV,Development,USAO,United States,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2023,2025,3
+100018,Kenya Education Partnership,KENO,Kenya,EARO,East Africa,DEV,Development,DEUO,Germany,F002,Grants,PRG001,Education,S1001,Education,2026,2027,2
+100019,Kenya Livelihoods Partnership,KENO,Kenya,EARO,East Africa,DEV,Development,USAO,United States,F003,Private Non-Sponsorship,PRG005,Livelihoods,S5001,Livelihoods,2025,2027,3
+100020,Kenya Health & Nutrition Initiative,KENO,Kenya,EARO,East Africa,DEV,Development,USAO,United States,F002,Grants,PRG002,Health & Nutrition,S2001,Health & Nutrition,2024,2025,2
+100021,Rwanda Child Protection Strengthening Project,RWAO,Rwanda,EARO,East Africa,DEV,Development,AUSO,Australia,F001,Child Sponsorship,PRG004,Child Protection,S4001,Child Protection,2023,2026,4
+100022,Rwanda Gender Equality Initiative,RWAO,Rwanda,EARO,East Africa,DEV,Development,KORO,Korea,F002,Grants,PRG013,Gender Equality,S4001,Child Protection,2025,2026,2
+100023,Rwanda Early Childhood Development Resilience Programme,RWAO,Rwanda,EARO,East Africa,DEV,Development,TAWO,Taiwan,F003,Private Non-Sponsorship,PRG015,Early Childhood Development,S1001,Education,2025,2027,3
+100024,Rwanda Early Childhood Development Community Project,RWAO,Rwanda,EARO,East Africa,DEV,Development,HKGO,Hong Kong,F001,Child Sponsorship,PRG015,Early Childhood Development,S1001,Education,2026,2030,5
+100025,Rwanda Economic Development Community Project,RWAO,Rwanda,EARO,East Africa,DEV,Development,DEUO,Germany,F003,Private Non-Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2024,2025,2
+100026,Rwanda Economic Development Resilience Programme,RWAO,Rwanda,EARO,East Africa,DEV,Development,USAO,United States,F002,Grants,PRG007,Economic Development,S5001,Livelihoods,2025,2027,3
+100027,Rwanda Gender Equality Resilience Programme,RWAO,Rwanda,EARO,East Africa,DEV,Development,CANO,Canada,F003,Private Non-Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2026,2026,1
+100028,Somalia Emergency Response Community Project,SOMO,Somalia,EARO,East Africa,EMR,Emergency,UKOO,United Kingdom,F004,Disaster Response,PRG010,Emergency Response,S6001,Disaster Response,2026,2026,1
+100029,Somalia Community Development Community Project,SOMO,Somalia,EARO,East Africa,EMR,Emergency,KORO,Korea,F002,Grants,PRG008,Community Development,S5001,Livelihoods,2022,2024,3
+100030,Somalia Emergency Response Strengthening Project,SOMO,Somalia,EARO,East Africa,EMR,Emergency,UKOO,United Kingdom,F004,Disaster Response,PRG010,Emergency Response,S6001,Disaster Response,2025,2026,2
+100031,Somalia Gender Equality Initiative,SOMO,Somalia,EARO,East Africa,EMR,Emergency,USAO,United States,F004,Disaster Response,PRG013,Gender Equality,S4001,Child Protection,2023,2024,2
+100032,Somalia Emergency Response Impact Partnership,SOMO,Somalia,EARO,East Africa,EMR,Emergency,HKGO,Hong Kong,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2026,2026,1
+100033,Somalia Health & Nutrition Development Initiative,SOMO,Somalia,EARO,East Africa,EMR,Emergency,UKOO,United Kingdom,F001,Child Sponsorship,PRG002,Health & Nutrition,S2001,Health & Nutrition,2024,2026,3
+100034,Somalia Advocacy Development Initiative,SOMO,Somalia,EARO,East Africa,EMR,Emergency,UKOO,United Kingdom,F003,Private Non-Sponsorship,PRG011,Advocacy,S7001,Advocacy,2024,2024,1
+100035,South Sudan Disaster Risk Reduction Development Initiative,SSDO,South Sudan,EARO,East Africa,EMR,Emergency,CANO,Canada,F004,Disaster Response,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2022,2022,1
+100036,South Sudan Early Childhood Development Programme,SSDO,South Sudan,EARO,East Africa,EMR,Emergency,JPNO,Japan,F003,Private Non-Sponsorship,PRG015,Early Childhood Development,S1001,Education,2026,2027,2
+100037,South Sudan WASH Resilience Programme,SSDO,South Sudan,EARO,East Africa,EMR,Emergency,SGPO,Singapore,F002,Grants,PRG003,WASH,S3001,WASH,2022,2023,2
+100038,South Sudan Child Protection Programme,SSDO,South Sudan,EARO,East Africa,EMR,Emergency,AUSO,Australia,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2024,2024,1
+100039,South Sudan Faith & Development Community Project,SSDO,South Sudan,EARO,East Africa,EMR,Emergency,USAO,United States,F002,Grants,PRG012,Faith & Development,S7001,Advocacy,2023,2025,3
+100040,Sudan Advocacy Community Project,SDNO,Sudan,EARO,East Africa,EMR,Emergency,AUSO,Australia,F004,Disaster Response,PRG011,Advocacy,S7001,Advocacy,2026,2026,1
+100041,Sudan Early Childhood Development Resilience Programme,SDNO,Sudan,EARO,East Africa,EMR,Emergency,AUSO,Australia,F004,Disaster Response,PRG015,Early Childhood Development,S1001,Education,2026,2027,2
+100042,Sudan Child Protection Development Initiative,SDNO,Sudan,EARO,East Africa,EMR,Emergency,NZLO,New Zealand,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2026,2027,2
+100043,Sudan Emergency Response Initiative,SDNO,Sudan,EARO,East Africa,EMR,Emergency,USAO,United States,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2022,2023,2
+100044,Sudan Gender Equality Programme,SDNO,Sudan,EARO,East Africa,EMR,Emergency,SGPO,Singapore,F002,Grants,PRG013,Gender Equality,S4001,Child Protection,2023,2023,1
+100045,Sudan Child Protection Initiative,SDNO,Sudan,EARO,East Africa,EMR,Emergency,USAO,United States,F003,Private Non-Sponsorship,PRG004,Child Protection,S4001,Child Protection,2022,2024,3
+100046,Sudan Community Development Development Initiative,SDNO,Sudan,EARO,East Africa,EMR,Emergency,AUSO,Australia,F002,Grants,PRG008,Community Development,S5001,Livelihoods,2023,2024,2
+100047,Tanzania Child Protection Programme,TZAO,Tanzania,EARO,East Africa,DEV,Development,UKOO,United Kingdom,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2026,2028,3
+100048,Tanzania Education Development Initiative,TZAO,Tanzania,EARO,East Africa,DEV,Development,JPNO,Japan,F002,Grants,PRG001,Education,S1001,Education,2024,2024,1
+100049,Tanzania Gender Equality Partnership,TZAO,Tanzania,EARO,East Africa,DEV,Development,TAWO,Taiwan,F001,Child Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2023,2025,3
+100050,Tanzania Economic Development Programme,TZAO,Tanzania,EARO,East Africa,DEV,Development,DEUO,Germany,F001,Child Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2023,2026,4
+100051,Uganda Faith & Development Strengthening Project,UGAO,Uganda,EARO,East Africa,DEV,Development,AUSO,Australia,F001,Child Sponsorship,PRG012,Faith & Development,S7001,Advocacy,2025,2029,5
+100052,Uganda Early Childhood Development Impact Partnership,UGAO,Uganda,EARO,East Africa,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG015,Early Childhood Development,S1001,Education,2022,2024,3
+100053,Uganda WASH Partnership,UGAO,Uganda,EARO,East Africa,DEV,Development,USAO,United States,F003,Private Non-Sponsorship,PRG003,WASH,S3001,WASH,2025,2026,2
+100054,Uganda Disaster Risk Reduction Programme,UGAO,Uganda,EARO,East Africa,DEV,Development,CANO,Canada,F003,Private Non-Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2025,2026,2
+100055,Uganda Economic Development Initiative,UGAO,Uganda,EARO,East Africa,DEV,Development,UKOO,United Kingdom,F001,Child Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2023,2026,4
+100056,Uganda Sponsorship Operations Partnership,UGAO,Uganda,EARO,East Africa,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2025,2029,5
+100057,Burkina Faso Disaster Risk Reduction Development Initiative,BFAO,Burkina Faso,WARO,West Africa,EMR,Emergency,AUSO,Australia,F001,Child Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2024,2026,3
+100058,Burkina Faso Community Development Development Initiative,BFAO,Burkina Faso,WARO,West Africa,EMR,Emergency,KORO,Korea,F001,Child Sponsorship,PRG008,Community Development,S5001,Livelihoods,2022,2025,4
+100059,Burkina Faso Livelihoods Strengthening Project,BFAO,Burkina Faso,WARO,West Africa,EMR,Emergency,AUSO,Australia,F004,Disaster Response,PRG005,Livelihoods,S5001,Livelihoods,2024,2024,1
+100060,Burkina Faso Health & Nutrition Development Initiative,BFAO,Burkina Faso,WARO,West Africa,EMR,Emergency,USAO,United States,F002,Grants,PRG002,Health & Nutrition,S2001,Health & Nutrition,2022,2023,2
+100061,Burkina Faso Child Protection Impact Partnership,BFAO,Burkina Faso,WARO,West Africa,EMR,Emergency,KORO,Korea,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2022,2023,2
+100062,Burkina Faso Emergency Response Resilience Programme,BFAO,Burkina Faso,WARO,West Africa,EMR,Emergency,NZLO,New Zealand,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2025,2027,3
+100063,Burkina Faso Disaster Risk Reduction Initiative,BFAO,Burkina Faso,WARO,West Africa,EMR,Emergency,AUSO,Australia,F002,Grants,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2024,2025,2
+100064,Central African Republic Climate Resilience Programme,CAFO,Central African Republic,WARO,West Africa,EMR,Emergency,KORO,Korea,F002,Grants,PRG014,Climate Resilience,S6001,Disaster Response,2023,2023,1
+100065,Central African Republic Economic Development Development Initiative,CAFO,Central African Republic,WARO,West Africa,EMR,Emergency,DEUO,Germany,F003,Private Non-Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2022,2022,1
+100066,Central African Republic Climate Resilience Impact Partnership,CAFO,Central African Republic,WARO,West Africa,EMR,Emergency,HKGO,Hong Kong,F002,Grants,PRG014,Climate Resilience,S6001,Disaster Response,2023,2024,2
+100067,Central African Republic WASH Programme,CAFO,Central African Republic,WARO,West Africa,EMR,Emergency,HKGO,Hong Kong,F004,Disaster Response,PRG003,WASH,S3001,WASH,2024,2024,1
+100068,Central African Republic Livelihoods Strengthening Project,CAFO,Central African Republic,WARO,West Africa,EMR,Emergency,AUSO,Australia,F004,Disaster Response,PRG005,Livelihoods,S5001,Livelihoods,2022,2023,2
+100069,Central African Republic Emergency Response Development Initiative,CAFO,Central African Republic,WARO,West Africa,EMR,Emergency,CANO,Canada,F001,Child Sponsorship,PRG010,Emergency Response,S6001,Disaster Response,2026,2030,5
+100070,Central African Republic Health & Nutrition Development Initiative,CAFO,Central African Republic,WARO,West Africa,EMR,Emergency,DEUO,Germany,F004,Disaster Response,PRG002,Health & Nutrition,S2001,Health & Nutrition,2025,2026,2
+100071,Chad Disaster Risk Reduction Community Project,TCDO,Chad,WARO,West Africa,EMR,Emergency,CANO,Canada,F002,Grants,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2026,2028,3
+100072,Chad Gender Equality Strengthening Project,TCDO,Chad,WARO,West Africa,EMR,Emergency,KORO,Korea,F004,Disaster Response,PRG013,Gender Equality,S4001,Child Protection,2024,2025,2
+100073,Chad WASH Programme,TCDO,Chad,WARO,West Africa,EMR,Emergency,TAWO,Taiwan,F004,Disaster Response,PRG003,WASH,S3001,WASH,2024,2025,2
+100074,Chad Advocacy Resilience Programme,TCDO,Chad,WARO,West Africa,EMR,Emergency,USAO,United States,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2023,2023,1
+100075,Chad Climate Resilience Development Initiative,TCDO,Chad,WARO,West Africa,EMR,Emergency,NZLO,New Zealand,F001,Child Sponsorship,PRG014,Climate Resilience,S6001,Disaster Response,2023,2025,3
+100076,Chad Early Childhood Development Programme,TCDO,Chad,WARO,West Africa,EMR,Emergency,USAO,United States,F002,Grants,PRG015,Early Childhood Development,S1001,Education,2026,2026,1
+100077,Chad Emergency Response Partnership,TCDO,Chad,WARO,West Africa,EMR,Emergency,DEUO,Germany,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2026,2027,2
+100078,Ghana Gender Equality Impact Partnership,GHAO,Ghana,WARO,West Africa,DEV,Development,USAO,United States,F003,Private Non-Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2024,2024,1
+100079,Ghana Education Development Initiative,GHAO,Ghana,WARO,West Africa,DEV,Development,HKGO,Hong Kong,F001,Child Sponsorship,PRG001,Education,S1001,Education,2025,2027,3
+100080,Ghana Disaster Risk Reduction Initiative,GHAO,Ghana,WARO,West Africa,DEV,Development,USAO,United States,F003,Private Non-Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2025,2026,2
+100081,Ghana Early Childhood Development Programme,GHAO,Ghana,WARO,West Africa,DEV,Development,USAO,United States,F003,Private Non-Sponsorship,PRG015,Early Childhood Development,S1001,Education,2023,2023,1
+100082,Ghana Health & Nutrition Impact Partnership,GHAO,Ghana,WARO,West Africa,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG002,Health & Nutrition,S2001,Health & Nutrition,2022,2025,4
+100083,Ghana Disaster Risk Reduction Resilience Programme,GHAO,Ghana,WARO,West Africa,DEV,Development,DEUO,Germany,F001,Child Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2023,2026,4
+100084,Mali Early Childhood Development Programme,MLIO,Mali,WARO,West Africa,EMR,Emergency,USAO,United States,F004,Disaster Response,PRG015,Early Childhood Development,S1001,Education,2025,2026,2
+100085,Mali Faith & Development Partnership,MLIO,Mali,WARO,West Africa,EMR,Emergency,DEUO,Germany,F002,Grants,PRG012,Faith & Development,S7001,Advocacy,2024,2025,2
+100086,Mali WASH Programme,MLIO,Mali,WARO,West Africa,EMR,Emergency,KORO,Korea,F003,Private Non-Sponsorship,PRG003,WASH,S3001,WASH,2022,2023,2
+100087,Mali Emergency Response Resilience Programme,MLIO,Mali,WARO,West Africa,EMR,Emergency,JPNO,Japan,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2024,2025,2
+100088,Mali Economic Development Initiative,MLIO,Mali,WARO,West Africa,EMR,Emergency,UKOO,United Kingdom,F002,Grants,PRG007,Economic Development,S5001,Livelihoods,2025,2027,3
+100089,Mali Advocacy Resilience Programme,MLIO,Mali,WARO,West Africa,EMR,Emergency,NZLO,New Zealand,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2026,2026,1
+100090,Mauritania Faith & Development Impact Partnership,MRTO,Mauritania,WARO,West Africa,FRG,Fragile,AUSO,Australia,F001,Child Sponsorship,PRG012,Faith & Development,S7001,Advocacy,2022,2026,5
+100091,Mauritania WASH Community Project,MRTO,Mauritania,WARO,West Africa,FRG,Fragile,KORO,Korea,F001,Child Sponsorship,PRG003,WASH,S3001,WASH,2024,2027,4
+100092,Mauritania Community Development Initiative,MRTO,Mauritania,WARO,West Africa,FRG,Fragile,KORO,Korea,F004,Disaster Response,PRG008,Community Development,S5001,Livelihoods,2022,2022,1
+100093,Mauritania Gender Equality Strengthening Project,MRTO,Mauritania,WARO,West Africa,FRG,Fragile,DEUO,Germany,F003,Private Non-Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2023,2024,2
+100094,Mauritania Climate Resilience Programme,MRTO,Mauritania,WARO,West Africa,FRG,Fragile,HKGO,Hong Kong,F002,Grants,PRG014,Climate Resilience,S6001,Disaster Response,2024,2024,1
+100095,Mauritania WASH Programme,MRTO,Mauritania,WARO,West Africa,FRG,Fragile,KORO,Korea,F001,Child Sponsorship,PRG003,WASH,S3001,WASH,2025,2029,5
+100096,Mauritania Emergency Response Community Project,MRTO,Mauritania,WARO,West Africa,FRG,Fragile,JPNO,Japan,F004,Disaster Response,PRG010,Emergency Response,S6001,Disaster Response,2024,2025,2
+100097,Niger Disaster Risk Reduction Impact Partnership,NERO,Niger,WARO,West Africa,EMR,Emergency,AUSO,Australia,F003,Private Non-Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2022,2022,1
+100098,Niger Health & Nutrition Strengthening Project,NERO,Niger,WARO,West Africa,EMR,Emergency,DEUO,Germany,F002,Grants,PRG002,Health & Nutrition,S2001,Health & Nutrition,2022,2022,1
+100099,Niger WASH Partnership,NERO,Niger,WARO,West Africa,EMR,Emergency,USAO,United States,F004,Disaster Response,PRG003,WASH,S3001,WASH,2023,2023,1
+100100,Niger Gender Equality Resilience Programme,NERO,Niger,WARO,West Africa,EMR,Emergency,SGPO,Singapore,F004,Disaster Response,PRG013,Gender Equality,S4001,Child Protection,2023,2024,2
+100101,Niger Education Partnership,NERO,Niger,WARO,West Africa,EMR,Emergency,DEUO,Germany,F001,Child Sponsorship,PRG001,Education,S1001,Education,2025,2027,3
+100102,Niger Child Protection Impact Partnership,NERO,Niger,WARO,West Africa,EMR,Emergency,HKGO,Hong Kong,F004,Disaster Response,PRG004,Child Protection,S4001,Child Protection,2026,2026,1
+100103,Senegal Early Childhood Development Impact Partnership,SENO,Senegal,WARO,West Africa,DEV,Development,AUSO,Australia,F003,Private Non-Sponsorship,PRG015,Early Childhood Development,S1001,Education,2022,2022,1
+100104,Senegal Emergency Response Programme,SENO,Senegal,WARO,West Africa,DEV,Development,CANO,Canada,F001,Child Sponsorship,PRG010,Emergency Response,S6001,Disaster Response,2024,2028,5
+100105,Senegal Faith & Development Strengthening Project,SENO,Senegal,WARO,West Africa,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG012,Faith & Development,S7001,Advocacy,2023,2027,5
+100106,Senegal Economic Development Community Project,SENO,Senegal,WARO,West Africa,DEV,Development,HKGO,Hong Kong,F001,Child Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2024,2026,3
+100107,Senegal Sponsorship Operations Programme,SENO,Senegal,WARO,West Africa,DEV,Development,DEUO,Germany,F001,Child Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2023,2027,5
+100108,Senegal Education Programme,SENO,Senegal,WARO,West Africa,DEV,Development,SGPO,Singapore,F003,Private Non-Sponsorship,PRG001,Education,S1001,Education,2024,2025,2
+100109,Senegal WASH Community Project,SENO,Senegal,WARO,West Africa,DEV,Development,DEUO,Germany,F002,Grants,PRG003,WASH,S3001,WASH,2023,2023,1
+100110,Sierra Leone Climate Resilience Development Initiative,SLEO,Sierra Leone,WARO,West Africa,FRG,Fragile,USAO,United States,F002,Grants,PRG014,Climate Resilience,S6001,Disaster Response,2025,2027,3
+100111,Sierra Leone Livelihoods Programme,SLEO,Sierra Leone,WARO,West Africa,FRG,Fragile,CANO,Canada,F002,Grants,PRG005,Livelihoods,S5001,Livelihoods,2024,2024,1
+100112,Sierra Leone WASH Impact Partnership,SLEO,Sierra Leone,WARO,West Africa,FRG,Fragile,KORO,Korea,F001,Child Sponsorship,PRG003,WASH,S3001,WASH,2023,2027,5
+100113,Sierra Leone Community Development Resilience Programme,SLEO,Sierra Leone,WARO,West Africa,FRG,Fragile,DEUO,Germany,F001,Child Sponsorship,PRG008,Community Development,S5001,Livelihoods,2026,2030,5
+100114,Sierra Leone Livelihoods Strengthening Project,SLEO,Sierra Leone,WARO,West Africa,FRG,Fragile,USAO,United States,F002,Grants,PRG005,Livelihoods,S5001,Livelihoods,2026,2026,1
+100115,Sierra Leone Education Resilience Programme,SLEO,Sierra Leone,WARO,West Africa,FRG,Fragile,KORO,Korea,F002,Grants,PRG001,Education,S1001,Education,2025,2025,1
+100116,Angola Climate Resilience Programme,AGOO,Angola,SARO,Southern Africa,DEV,Development,SGPO,Singapore,F001,Child Sponsorship,PRG014,Climate Resilience,S6001,Disaster Response,2026,2028,3
+100117,Angola Child Protection Programme,AGOO,Angola,SARO,Southern Africa,DEV,Development,JPNO,Japan,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2024,2024,1
+100118,Angola Economic Development Resilience Programme,AGOO,Angola,SARO,Southern Africa,DEV,Development,USAO,United States,F004,Disaster Response,PRG007,Economic Development,S5001,Livelihoods,2025,2026,2
+100119,Angola Community Development Strengthening Project,AGOO,Angola,SARO,Southern Africa,DEV,Development,USAO,United States,F002,Grants,PRG008,Community Development,S5001,Livelihoods,2023,2023,1
+100120,Angola Early Childhood Development Resilience Programme,AGOO,Angola,SARO,Southern Africa,DEV,Development,KORO,Korea,F003,Private Non-Sponsorship,PRG015,Early Childhood Development,S1001,Education,2022,2023,2
+100121,Angola Economic Development Development Initiative,AGOO,Angola,SARO,Southern Africa,DEV,Development,TAWO,Taiwan,F001,Child Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2024,2026,3
+100122,Congo (DRC) Livelihoods Community Project,CODO,Congo (DRC),SARO,Southern Africa,EMR,Emergency,UKOO,United Kingdom,F002,Grants,PRG005,Livelihoods,S5001,Livelihoods,2025,2027,3
+100123,Congo (DRC) Health & Nutrition Resilience Programme,CODO,Congo (DRC),SARO,Southern Africa,EMR,Emergency,JPNO,Japan,F004,Disaster Response,PRG002,Health & Nutrition,S2001,Health & Nutrition,2026,2026,1
+100124,Congo (DRC) Emergency Response Community Project,CODO,Congo (DRC),SARO,Southern Africa,EMR,Emergency,UKOO,United Kingdom,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2024,2024,1
+100125,Congo (DRC) Health & Nutrition Initiative,CODO,Congo (DRC),SARO,Southern Africa,EMR,Emergency,USAO,United States,F002,Grants,PRG002,Health & Nutrition,S2001,Health & Nutrition,2025,2025,1
+100126,Congo (DRC) Emergency Response Programme,CODO,Congo (DRC),SARO,Southern Africa,EMR,Emergency,CANO,Canada,F001,Child Sponsorship,PRG010,Emergency Response,S6001,Disaster Response,2022,2026,5
+100127,Eswatini Sponsorship Operations Impact Partnership,SWZO,Eswatini,SARO,Southern Africa,DEV,Development,TAWO,Taiwan,F001,Child Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2022,2024,3
+100128,Eswatini Economic Development Resilience Programme,SWZO,Eswatini,SARO,Southern Africa,DEV,Development,USAO,United States,F002,Grants,PRG007,Economic Development,S5001,Livelihoods,2024,2025,2
+100129,Eswatini Sponsorship Operations Resilience Programme,SWZO,Eswatini,SARO,Southern Africa,DEV,Development,SGPO,Singapore,F001,Child Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2025,2029,5
+100130,Eswatini Sponsorship Operations Initiative,SWZO,Eswatini,SARO,Southern Africa,DEV,Development,KORO,Korea,F001,Child Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2024,2028,5
+100131,Eswatini Community Development Strengthening Project,SWZO,Eswatini,SARO,Southern Africa,DEV,Development,CANO,Canada,F003,Private Non-Sponsorship,PRG008,Community Development,S5001,Livelihoods,2023,2025,3
+100132,Eswatini Climate Resilience Impact Partnership,SWZO,Eswatini,SARO,Southern Africa,DEV,Development,KORO,Korea,F001,Child Sponsorship,PRG014,Climate Resilience,S6001,Disaster Response,2025,2028,4
+100133,Eswatini Gender Equality Development Initiative,SWZO,Eswatini,SARO,Southern Africa,DEV,Development,KORO,Korea,F002,Grants,PRG013,Gender Equality,S4001,Child Protection,2022,2024,3
+100134,Lesotho Climate Resilience Development Initiative,LSOO,Lesotho,SARO,Southern Africa,DEV,Development,JPNO,Japan,F003,Private Non-Sponsorship,PRG014,Climate Resilience,S6001,Disaster Response,2023,2024,2
+100135,Lesotho Health & Nutrition Programme,LSOO,Lesotho,SARO,Southern Africa,DEV,Development,USAO,United States,F002,Grants,PRG002,Health & Nutrition,S2001,Health & Nutrition,2025,2026,2
+100136,Lesotho Sponsorship Operations Community Project,LSOO,Lesotho,SARO,Southern Africa,DEV,Development,KORO,Korea,F001,Child Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2022,2026,5
+100137,Lesotho Faith & Development Programme,LSOO,Lesotho,SARO,Southern Africa,DEV,Development,AUSO,Australia,F002,Grants,PRG012,Faith & Development,S7001,Advocacy,2023,2024,2
+100138,Lesotho Disaster Risk Reduction Development Initiative,LSOO,Lesotho,SARO,Southern Africa,DEV,Development,KORO,Korea,F002,Grants,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2023,2025,3
+100139,Malawi Education Programme,MWIO,Malawi,SARO,Southern Africa,FRG,Fragile,CANO,Canada,F001,Child Sponsorship,PRG001,Education,S1001,Education,2024,2026,3
+100140,Malawi Climate Resilience Resilience Programme,MWIO,Malawi,SARO,Southern Africa,FRG,Fragile,USAO,United States,F002,Grants,PRG014,Climate Resilience,S6001,Disaster Response,2023,2025,3
+100141,Malawi Child Protection Community Project,MWIO,Malawi,SARO,Southern Africa,FRG,Fragile,NZLO,New Zealand,F004,Disaster Response,PRG004,Child Protection,S4001,Child Protection,2023,2023,1
+100142,Malawi Disaster Risk Reduction Development Initiative,MWIO,Malawi,SARO,Southern Africa,FRG,Fragile,USAO,United States,F003,Private Non-Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2022,2023,2
+100143,Malawi Advocacy Impact Partnership,MWIO,Malawi,SARO,Southern Africa,FRG,Fragile,USAO,United States,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2023,2023,1
+100144,Malawi Gender Equality Strengthening Project,MWIO,Malawi,SARO,Southern Africa,FRG,Fragile,DEUO,Germany,F002,Grants,PRG013,Gender Equality,S4001,Child Protection,2026,2028,3
+100145,Mozambique Livelihoods Partnership,MOZO,Mozambique,SARO,Southern Africa,EMR,Emergency,USAO,United States,F001,Child Sponsorship,PRG005,Livelihoods,S5001,Livelihoods,2023,2026,4
+100146,Mozambique Economic Development Development Initiative,MOZO,Mozambique,SARO,Southern Africa,EMR,Emergency,USAO,United States,F002,Grants,PRG007,Economic Development,S5001,Livelihoods,2025,2025,1
+100147,Mozambique Emergency Response Development Initiative,MOZO,Mozambique,SARO,Southern Africa,EMR,Emergency,JPNO,Japan,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2022,2024,3
+100148,Mozambique Emergency Response Programme,MOZO,Mozambique,SARO,Southern Africa,EMR,Emergency,USAO,United States,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2023,2025,3
+100149,Mozambique Community Development Community Project,MOZO,Mozambique,SARO,Southern Africa,EMR,Emergency,JPNO,Japan,F004,Disaster Response,PRG008,Community Development,S5001,Livelihoods,2022,2023,2
+100150,Mozambique Emergency Response Resilience Programme,MOZO,Mozambique,SARO,Southern Africa,EMR,Emergency,USAO,United States,F004,Disaster Response,PRG010,Emergency Response,S6001,Disaster Response,2024,2025,2
+100151,Mozambique Community Development Programme,MOZO,Mozambique,SARO,Southern Africa,EMR,Emergency,KORO,Korea,F004,Disaster Response,PRG008,Community Development,S5001,Livelihoods,2022,2023,2
+100152,South Africa Child Protection Partnership,ZAFO,South Africa,SARO,Southern Africa,DEV,Development,JPNO,Japan,F001,Child Sponsorship,PRG004,Child Protection,S4001,Child Protection,2024,2026,3
+100153,South Africa Disaster Risk Reduction Development Initiative,ZAFO,South Africa,SARO,Southern Africa,DEV,Development,CANO,Canada,F001,Child Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2024,2026,3
+100154,South Africa Faith & Development Community Project,ZAFO,South Africa,SARO,Southern Africa,DEV,Development,JPNO,Japan,F002,Grants,PRG012,Faith & Development,S7001,Advocacy,2024,2025,2
+100155,South Africa Early Childhood Development Community Project,ZAFO,South Africa,SARO,Southern Africa,DEV,Development,HKGO,Hong Kong,F003,Private Non-Sponsorship,PRG015,Early Childhood Development,S1001,Education,2023,2025,3
+100156,South Africa Livelihoods Partnership,ZAFO,South Africa,SARO,Southern Africa,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG005,Livelihoods,S5001,Livelihoods,2025,2027,3
+100157,South Africa Education Strengthening Project,ZAFO,South Africa,SARO,Southern Africa,DEV,Development,USAO,United States,F003,Private Non-Sponsorship,PRG001,Education,S1001,Education,2022,2023,2
+100158,Zambia Early Childhood Development Partnership,ZMBO,Zambia,SARO,Southern Africa,DEV,Development,AUSO,Australia,F001,Child Sponsorship,PRG015,Early Childhood Development,S1001,Education,2022,2024,3
+100159,Zambia Economic Development Partnership,ZMBO,Zambia,SARO,Southern Africa,DEV,Development,DEUO,Germany,F001,Child Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2023,2025,3
+100160,Zambia Early Childhood Development Resilience Programme,ZMBO,Zambia,SARO,Southern Africa,DEV,Development,CANO,Canada,F002,Grants,PRG015,Early Childhood Development,S1001,Education,2025,2025,1
+100161,Zambia Climate Resilience Resilience Programme,ZMBO,Zambia,SARO,Southern Africa,DEV,Development,DEUO,Germany,F003,Private Non-Sponsorship,PRG014,Climate Resilience,S6001,Disaster Response,2025,2027,3
+100162,Zambia Early Childhood Development Initiative,ZMBO,Zambia,SARO,Southern Africa,DEV,Development,UKOO,United Kingdom,F003,Private Non-Sponsorship,PRG015,Early Childhood Development,S1001,Education,2025,2027,3
+100163,Zambia Gender Equality Impact Partnership,ZMBO,Zambia,SARO,Southern Africa,DEV,Development,JPNO,Japan,F001,Child Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2023,2025,3
+100164,Zambia Gender Equality Initiative,ZMBO,Zambia,SARO,Southern Africa,DEV,Development,JPNO,Japan,F001,Child Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2024,2028,5
+100165,Zimbabwe Sponsorship Operations Community Project,ZWEO,Zimbabwe,SARO,Southern Africa,FRG,Fragile,KORO,Korea,F002,Grants,PRG009,Sponsorship Operations,S4001,Child Protection,2022,2023,2
+100166,Zimbabwe Gender Equality Impact Partnership,ZWEO,Zimbabwe,SARO,Southern Africa,FRG,Fragile,USAO,United States,F002,Grants,PRG013,Gender Equality,S4001,Child Protection,2023,2025,3
+100167,Zimbabwe Livelihoods Development Initiative,ZWEO,Zimbabwe,SARO,Southern Africa,FRG,Fragile,USAO,United States,F002,Grants,PRG005,Livelihoods,S5001,Livelihoods,2025,2025,1
+100168,Zimbabwe Community Development Partnership,ZWEO,Zimbabwe,SARO,Southern Africa,FRG,Fragile,USAO,United States,F002,Grants,PRG008,Community Development,S5001,Livelihoods,2025,2027,3
+100169,Zimbabwe Disaster Risk Reduction Resilience Programme,ZWEO,Zimbabwe,SARO,Southern Africa,FRG,Fragile,SGPO,Singapore,F001,Child Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2024,2027,4
+100170,Cambodia Education Impact Partnership,KHMO,Cambodia,EASO,East Asia,DEV,Development,NZLO,New Zealand,F001,Child Sponsorship,PRG001,Education,S1001,Education,2024,2027,4
+100171,Cambodia Community Development Development Initiative,KHMO,Cambodia,EASO,East Asia,DEV,Development,AUSO,Australia,F003,Private Non-Sponsorship,PRG008,Community Development,S5001,Livelihoods,2023,2024,2
+100172,Cambodia Advocacy Programme,KHMO,Cambodia,EASO,East Asia,DEV,Development,AUSO,Australia,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2025,2026,2
+100173,Cambodia Health & Nutrition Initiative,KHMO,Cambodia,EASO,East Asia,DEV,Development,AUSO,Australia,F001,Child Sponsorship,PRG002,Health & Nutrition,S2001,Health & Nutrition,2022,2025,4
+100174,Cambodia Education Strengthening Project,KHMO,Cambodia,EASO,East Asia,DEV,Development,SGPO,Singapore,F001,Child Sponsorship,PRG001,Education,S1001,Education,2023,2027,5
+100175,Cambodia Child Protection Development Initiative,KHMO,Cambodia,EASO,East Asia,DEV,Development,KORO,Korea,F001,Child Sponsorship,PRG004,Child Protection,S4001,Child Protection,2022,2025,4
+100176,China Community Development Development Initiative,CHNO,China,EASO,East Asia,DEV,Development,USAO,United States,F002,Grants,PRG008,Community Development,S5001,Livelihoods,2024,2025,2
+100177,China Education Programme,CHNO,China,EASO,East Asia,DEV,Development,KORO,Korea,F002,Grants,PRG001,Education,S1001,Education,2024,2025,2
+100178,China WASH Initiative,CHNO,China,EASO,East Asia,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG003,WASH,S3001,WASH,2022,2025,4
+100179,Laos Gender Equality Initiative,LAOO,Laos,EASO,East Asia,DEV,Development,NZLO,New Zealand,F001,Child Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2025,2029,5
+100180,Laos Faith & Development Programme,LAOO,Laos,EASO,East Asia,DEV,Development,NZLO,New Zealand,F003,Private Non-Sponsorship,PRG012,Faith & Development,S7001,Advocacy,2022,2022,1
+100181,Laos Gender Equality Programme,LAOO,Laos,EASO,East Asia,DEV,Development,AUSO,Australia,F001,Child Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2024,2026,3
+100182,Laos Health & Nutrition Initiative,LAOO,Laos,EASO,East Asia,DEV,Development,DEUO,Germany,F002,Grants,PRG002,Health & Nutrition,S2001,Health & Nutrition,2022,2023,2
+100183,Laos Economic Development Programme,LAOO,Laos,EASO,East Asia,DEV,Development,CANO,Canada,F003,Private Non-Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2024,2026,3
+100184,Laos Early Childhood Development Strengthening Project,LAOO,Laos,EASO,East Asia,DEV,Development,TAWO,Taiwan,F001,Child Sponsorship,PRG015,Early Childhood Development,S1001,Education,2022,2025,4
+100185,Laos Advocacy Initiative,LAOO,Laos,EASO,East Asia,DEV,Development,CANO,Canada,F001,Child Sponsorship,PRG011,Advocacy,S7001,Advocacy,2022,2025,4
+100186,Mongolia Early Childhood Development Partnership,MNGO,Mongolia,EASO,East Asia,DEV,Development,JPNO,Japan,F003,Private Non-Sponsorship,PRG015,Early Childhood Development,S1001,Education,2024,2026,3
+100187,Mongolia Livelihoods Partnership,MNGO,Mongolia,EASO,East Asia,DEV,Development,DEUO,Germany,F001,Child Sponsorship,PRG005,Livelihoods,S5001,Livelihoods,2026,2030,5
+100188,Mongolia Disaster Risk Reduction Initiative,MNGO,Mongolia,EASO,East Asia,DEV,Development,CANO,Canada,F001,Child Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2024,2026,3
+100189,Mongolia Community Development Partnership,MNGO,Mongolia,EASO,East Asia,DEV,Development,KORO,Korea,F003,Private Non-Sponsorship,PRG008,Community Development,S5001,Livelihoods,2023,2024,2
+100190,Mongolia Climate Resilience Development Initiative,MNGO,Mongolia,EASO,East Asia,DEV,Development,AUSO,Australia,F001,Child Sponsorship,PRG014,Climate Resilience,S6001,Disaster Response,2025,2027,3
+100191,Mongolia Early Childhood Development Programme,MNGO,Mongolia,EASO,East Asia,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG015,Early Childhood Development,S1001,Education,2023,2026,4
+100192,Mongolia Advocacy Impact Partnership,MNGO,Mongolia,EASO,East Asia,DEV,Development,CANO,Canada,F001,Child Sponsorship,PRG011,Advocacy,S7001,Advocacy,2024,2026,3
+100193,Myanmar Child Protection Partnership,MMRO,Myanmar,EASO,East Asia,EMR,Emergency,DEUO,Germany,F004,Disaster Response,PRG004,Child Protection,S4001,Child Protection,2023,2023,1
+100194,Myanmar Health & Nutrition Resilience Programme,MMRO,Myanmar,EASO,East Asia,EMR,Emergency,KORO,Korea,F004,Disaster Response,PRG002,Health & Nutrition,S2001,Health & Nutrition,2023,2023,1
+100195,Myanmar Education Community Project,MMRO,Myanmar,EASO,East Asia,EMR,Emergency,DEUO,Germany,F004,Disaster Response,PRG001,Education,S1001,Education,2023,2023,1
+100196,Myanmar Faith & Development Initiative,MMRO,Myanmar,EASO,East Asia,EMR,Emergency,KORO,Korea,F002,Grants,PRG012,Faith & Development,S7001,Advocacy,2023,2024,2
+100197,Myanmar Emergency Response Resilience Programme,MMRO,Myanmar,EASO,East Asia,EMR,Emergency,CANO,Canada,F004,Disaster Response,PRG010,Emergency Response,S6001,Disaster Response,2025,2025,1
+100198,Myanmar Education Development Initiative,MMRO,Myanmar,EASO,East Asia,EMR,Emergency,AUSO,Australia,F002,Grants,PRG001,Education,S1001,Education,2022,2022,1
+100199,Myanmar Gender Equality Impact Partnership,MMRO,Myanmar,EASO,East Asia,EMR,Emergency,USAO,United States,F004,Disaster Response,PRG013,Gender Equality,S4001,Child Protection,2024,2024,1
+100200,North Korea Child Protection Development Initiative,PRKO,North Korea,EASO,East Asia,FRG,Fragile,DEUO,Germany,F004,Disaster Response,PRG004,Child Protection,S4001,Child Protection,2022,2022,1
+100201,North Korea Faith & Development Partnership,PRKO,North Korea,EASO,East Asia,FRG,Fragile,UKOO,United Kingdom,F003,Private Non-Sponsorship,PRG012,Faith & Development,S7001,Advocacy,2024,2026,3
+100202,North Korea Community Development Initiative,PRKO,North Korea,EASO,East Asia,FRG,Fragile,DEUO,Germany,F001,Child Sponsorship,PRG008,Community Development,S5001,Livelihoods,2022,2024,3
+100203,North Korea Faith & Development Resilience Programme,PRKO,North Korea,EASO,East Asia,FRG,Fragile,CANO,Canada,F002,Grants,PRG012,Faith & Development,S7001,Advocacy,2022,2023,2
+100204,North Korea Sponsorship Operations Community Project,PRKO,North Korea,EASO,East Asia,FRG,Fragile,USAO,United States,F003,Private Non-Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2026,2027,2
+100205,North Korea Health & Nutrition Resilience Programme,PRKO,North Korea,EASO,East Asia,FRG,Fragile,AUSO,Australia,F002,Grants,PRG002,Health & Nutrition,S2001,Health & Nutrition,2024,2026,3
+100206,North Korea Disaster Risk Reduction Strengthening Project,PRKO,North Korea,EASO,East Asia,FRG,Fragile,CANO,Canada,F002,Grants,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2024,2025,2
+100207,Thailand Livelihoods Resilience Programme,THAO,Thailand,EASO,East Asia,DEV,Development,KORO,Korea,F001,Child Sponsorship,PRG005,Livelihoods,S5001,Livelihoods,2024,2026,3
+100208,Thailand Early Childhood Development Community Project,THAO,Thailand,EASO,East Asia,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG015,Early Childhood Development,S1001,Education,2022,2026,5
+100209,Thailand Child Protection Resilience Programme,THAO,Thailand,EASO,East Asia,DEV,Development,JPNO,Japan,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2023,2023,1
+100210,Thailand WASH Development Initiative,THAO,Thailand,EASO,East Asia,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG003,WASH,S3001,WASH,2024,2026,3
+100211,Thailand Emergency Response Partnership,THAO,Thailand,EASO,East Asia,DEV,Development,CANO,Canada,F001,Child Sponsorship,PRG010,Emergency Response,S6001,Disaster Response,2022,2024,3
+100212,Thailand Early Childhood Development Resilience Programme,THAO,Thailand,EASO,East Asia,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG015,Early Childhood Development,S1001,Education,2024,2028,5
+100213,Thailand Education Strengthening Project,THAO,Thailand,EASO,East Asia,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG001,Education,S1001,Education,2023,2027,5
+100214,Vietnam Economic Development Initiative,VNMO,Vietnam,EASO,East Asia,DEV,Development,DEUO,Germany,F001,Child Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2022,2026,5
+100215,Vietnam Advocacy Strengthening Project,VNMO,Vietnam,EASO,East Asia,DEV,Development,SGPO,Singapore,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2024,2026,3
+100216,Vietnam Livelihoods Development Initiative,VNMO,Vietnam,EASO,East Asia,DEV,Development,DEUO,Germany,F003,Private Non-Sponsorship,PRG005,Livelihoods,S5001,Livelihoods,2026,2027,2
+100217,Vietnam Livelihoods Initiative,VNMO,Vietnam,EASO,East Asia,DEV,Development,KORO,Korea,F001,Child Sponsorship,PRG005,Livelihoods,S5001,Livelihoods,2025,2028,4
+100218,Vietnam Child Protection Strengthening Project,VNMO,Vietnam,EASO,East Asia,DEV,Development,DEUO,Germany,F003,Private Non-Sponsorship,PRG004,Child Protection,S4001,Child Protection,2025,2025,1
+100219,Vietnam Sponsorship Operations Partnership,VNMO,Vietnam,EASO,East Asia,DEV,Development,NZLO,New Zealand,F003,Private Non-Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2022,2023,2
+100220,Bangladesh Faith & Development Impact Partnership,BGDO,Bangladesh,SAPO,South Asia & Pacific,DEV,Development,JPNO,Japan,F001,Child Sponsorship,PRG012,Faith & Development,S7001,Advocacy,2025,2028,4
+100221,Bangladesh Child Protection Community Project,BGDO,Bangladesh,SAPO,South Asia & Pacific,DEV,Development,CANO,Canada,F001,Child Sponsorship,PRG004,Child Protection,S4001,Child Protection,2023,2027,5
+100222,Bangladesh Sponsorship Operations Community Project,BGDO,Bangladesh,SAPO,South Asia & Pacific,DEV,Development,AUSO,Australia,F001,Child Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2024,2028,5
+100223,Bangladesh Economic Development Strengthening Project,BGDO,Bangladesh,SAPO,South Asia & Pacific,DEV,Development,DEUO,Germany,F002,Grants,PRG007,Economic Development,S5001,Livelihoods,2024,2024,1
+100224,Bangladesh Early Childhood Development Programme,BGDO,Bangladesh,SAPO,South Asia & Pacific,DEV,Development,JPNO,Japan,F001,Child Sponsorship,PRG015,Early Childhood Development,S1001,Education,2026,2030,5
+100225,Bangladesh Faith & Development Development Initiative,BGDO,Bangladesh,SAPO,South Asia & Pacific,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG012,Faith & Development,S7001,Advocacy,2023,2026,4
+100226,India Faith & Development Strengthening Project,INDO,India,SAPO,South Asia & Pacific,DEV,Development,CANO,Canada,F002,Grants,PRG012,Faith & Development,S7001,Advocacy,2022,2024,3
+100227,India Gender Equality Partnership,INDO,India,SAPO,South Asia & Pacific,DEV,Development,USAO,United States,F002,Grants,PRG013,Gender Equality,S4001,Child Protection,2023,2025,3
+100228,India Climate Resilience Partnership,INDO,India,SAPO,South Asia & Pacific,DEV,Development,DEUO,Germany,F002,Grants,PRG014,Climate Resilience,S6001,Disaster Response,2024,2026,3
+100229,India Economic Development Programme,INDO,India,SAPO,South Asia & Pacific,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2023,2027,5
+100230,Indonesia Education Resilience Programme,IDNO,Indonesia,SAPO,South Asia & Pacific,DEV,Development,AUSO,Australia,F002,Grants,PRG001,Education,S1001,Education,2023,2023,1
+100231,Indonesia Early Childhood Development Community Project,IDNO,Indonesia,SAPO,South Asia & Pacific,DEV,Development,USAO,United States,F002,Grants,PRG015,Early Childhood Development,S1001,Education,2024,2024,1
+100232,Indonesia WASH Resilience Programme,IDNO,Indonesia,SAPO,South Asia & Pacific,DEV,Development,KORO,Korea,F001,Child Sponsorship,PRG003,WASH,S3001,WASH,2026,2028,3
+100233,Indonesia Community Development Programme,IDNO,Indonesia,SAPO,South Asia & Pacific,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG008,Community Development,S5001,Livelihoods,2023,2025,3
+100234,Indonesia Economic Development Strengthening Project,IDNO,Indonesia,SAPO,South Asia & Pacific,DEV,Development,NZLO,New Zealand,F003,Private Non-Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2024,2025,2
+100235,Nepal Education Strengthening Project,NPLO,Nepal,SAPO,South Asia & Pacific,FRG,Fragile,USAO,United States,F002,Grants,PRG001,Education,S1001,Education,2026,2027,2
+100236,Nepal Gender Equality Impact Partnership,NPLO,Nepal,SAPO,South Asia & Pacific,FRG,Fragile,KORO,Korea,F003,Private Non-Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2024,2024,1
+100237,Nepal Livelihoods Resilience Programme,NPLO,Nepal,SAPO,South Asia & Pacific,FRG,Fragile,KORO,Korea,F002,Grants,PRG005,Livelihoods,S5001,Livelihoods,2022,2023,2
+100238,Nepal Disaster Risk Reduction Partnership,NPLO,Nepal,SAPO,South Asia & Pacific,FRG,Fragile,CANO,Canada,F004,Disaster Response,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2025,2025,1
+100239,Papua New Guinea WASH Programme,PGNO,Papua New Guinea,SAPO,South Asia & Pacific,FRG,Fragile,TAWO,Taiwan,F002,Grants,PRG003,WASH,S3001,WASH,2023,2023,1
+100240,Papua New Guinea Community Development Impact Partnership,PGNO,Papua New Guinea,SAPO,South Asia & Pacific,FRG,Fragile,NZLO,New Zealand,F002,Grants,PRG008,Community Development,S5001,Livelihoods,2022,2024,3
+100241,Papua New Guinea Sponsorship Operations Development Initiative,PGNO,Papua New Guinea,SAPO,South Asia & Pacific,FRG,Fragile,UKOO,United Kingdom,F004,Disaster Response,PRG009,Sponsorship Operations,S4001,Child Protection,2024,2025,2
+100242,Papua New Guinea Economic Development Programme,PGNO,Papua New Guinea,SAPO,South Asia & Pacific,FRG,Fragile,CANO,Canada,F001,Child Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2024,2027,4
+100243,Papua New Guinea Climate Resilience Programme,PGNO,Papua New Guinea,SAPO,South Asia & Pacific,FRG,Fragile,AUSO,Australia,F003,Private Non-Sponsorship,PRG014,Climate Resilience,S6001,Disaster Response,2022,2022,1
+100244,Papua New Guinea Sponsorship Operations Community Project,PGNO,Papua New Guinea,SAPO,South Asia & Pacific,FRG,Fragile,UKOO,United Kingdom,F001,Child Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2023,2026,4
+100245,Papua New Guinea Disaster Risk Reduction Strengthening Project,PGNO,Papua New Guinea,SAPO,South Asia & Pacific,FRG,Fragile,USAO,United States,F002,Grants,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2023,2024,2
+100246,Philippines Community Development Impact Partnership,PHLO,Philippines,SAPO,South Asia & Pacific,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG008,Community Development,S5001,Livelihoods,2024,2027,4
+100247,Philippines Advocacy Impact Partnership,PHLO,Philippines,SAPO,South Asia & Pacific,DEV,Development,USAO,United States,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2023,2025,3
+100248,Philippines Livelihoods Partnership,PHLO,Philippines,SAPO,South Asia & Pacific,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG005,Livelihoods,S5001,Livelihoods,2025,2028,4
+100249,Philippines Disaster Risk Reduction Development Initiative,PHLO,Philippines,SAPO,South Asia & Pacific,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2022,2026,5
+100250,Solomon Islands Faith & Development Programme,SLBO,Solomon Islands,SAPO,South Asia & Pacific,FRG,Fragile,DEUO,Germany,F001,Child Sponsorship,PRG012,Faith & Development,S7001,Advocacy,2023,2026,4
+100251,Solomon Islands Child Protection Development Initiative,SLBO,Solomon Islands,SAPO,South Asia & Pacific,FRG,Fragile,HKGO,Hong Kong,F001,Child Sponsorship,PRG004,Child Protection,S4001,Child Protection,2025,2028,4
+100252,Solomon Islands Early Childhood Development Programme,SLBO,Solomon Islands,SAPO,South Asia & Pacific,FRG,Fragile,DEUO,Germany,F003,Private Non-Sponsorship,PRG015,Early Childhood Development,S1001,Education,2022,2022,1
+100253,Solomon Islands Early Childhood Development Strengthening Project,SLBO,Solomon Islands,SAPO,South Asia & Pacific,FRG,Fragile,AUSO,Australia,F002,Grants,PRG015,Early Childhood Development,S1001,Education,2022,2022,1
+100254,Solomon Islands Disaster Risk Reduction Community Project,SLBO,Solomon Islands,SAPO,South Asia & Pacific,FRG,Fragile,DEUO,Germany,F003,Private Non-Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2023,2023,1
+100255,Solomon Islands Climate Resilience Programme,SLBO,Solomon Islands,SAPO,South Asia & Pacific,FRG,Fragile,USAO,United States,F002,Grants,PRG014,Climate Resilience,S6001,Disaster Response,2023,2024,2
+100256,Solomon Islands Disaster Risk Reduction Partnership,SLBO,Solomon Islands,SAPO,South Asia & Pacific,FRG,Fragile,USAO,United States,F004,Disaster Response,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2024,2024,1
+100257,Sri Lanka Climate Resilience Initiative,LKAO,Sri Lanka,SAPO,South Asia & Pacific,FRG,Fragile,CANO,Canada,F001,Child Sponsorship,PRG014,Climate Resilience,S6001,Disaster Response,2023,2025,3
+100258,Sri Lanka WASH Development Initiative,LKAO,Sri Lanka,SAPO,South Asia & Pacific,FRG,Fragile,USAO,United States,F004,Disaster Response,PRG003,WASH,S3001,WASH,2024,2024,1
+100259,Sri Lanka Economic Development Impact Partnership,LKAO,Sri Lanka,SAPO,South Asia & Pacific,FRG,Fragile,CANO,Canada,F002,Grants,PRG007,Economic Development,S5001,Livelihoods,2023,2024,2
+100260,Sri Lanka Advocacy Resilience Programme,LKAO,Sri Lanka,SAPO,South Asia & Pacific,FRG,Fragile,CANO,Canada,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2024,2024,1
+100261,Sri Lanka Disaster Risk Reduction Strengthening Project,LKAO,Sri Lanka,SAPO,South Asia & Pacific,FRG,Fragile,KORO,Korea,F001,Child Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2023,2026,4
+100262,Sri Lanka Disaster Risk Reduction Partnership,LKAO,Sri Lanka,SAPO,South Asia & Pacific,FRG,Fragile,AUSO,Australia,F001,Child Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2026,2028,3
+100263,Timor-Leste Climate Resilience Development Initiative,TLSO,Timor-Leste,SAPO,South Asia & Pacific,FRG,Fragile,USAO,United States,F004,Disaster Response,PRG014,Climate Resilience,S6001,Disaster Response,2025,2026,2
+100264,Timor-Leste Gender Equality Impact Partnership,TLSO,Timor-Leste,SAPO,South Asia & Pacific,FRG,Fragile,USAO,United States,F001,Child Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2026,2029,4
+100265,Timor-Leste Community Development Community Project,TLSO,Timor-Leste,SAPO,South Asia & Pacific,FRG,Fragile,JPNO,Japan,F002,Grants,PRG008,Community Development,S5001,Livelihoods,2026,2028,3
+100266,Timor-Leste Education Partnership,TLSO,Timor-Leste,SAPO,South Asia & Pacific,FRG,Fragile,USAO,United States,F002,Grants,PRG001,Education,S1001,Education,2022,2023,2
+100267,Timor-Leste Climate Resilience Resilience Programme,TLSO,Timor-Leste,SAPO,South Asia & Pacific,FRG,Fragile,USAO,United States,F002,Grants,PRG014,Climate Resilience,S6001,Disaster Response,2026,2028,3
+100268,Timor-Leste Disaster Risk Reduction Development Initiative,TLSO,Timor-Leste,SAPO,South Asia & Pacific,FRG,Fragile,KORO,Korea,F002,Grants,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2022,2022,1
+100269,Vanuatu Health & Nutrition Strengthening Project,VUTO,Vanuatu,SAPO,South Asia & Pacific,FRG,Fragile,USAO,United States,F002,Grants,PRG002,Health & Nutrition,S2001,Health & Nutrition,2022,2024,3
+100270,Vanuatu Disaster Risk Reduction Initiative,VUTO,Vanuatu,SAPO,South Asia & Pacific,FRG,Fragile,UKOO,United Kingdom,F002,Grants,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2024,2025,2
+100271,Vanuatu Economic Development Impact Partnership,VUTO,Vanuatu,SAPO,South Asia & Pacific,FRG,Fragile,CANO,Canada,F001,Child Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2025,2029,5
+100272,Vanuatu Child Protection Programme,VUTO,Vanuatu,SAPO,South Asia & Pacific,FRG,Fragile,AUSO,Australia,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2023,2023,1
+100273,Vanuatu Sponsorship Operations Community Project,VUTO,Vanuatu,SAPO,South Asia & Pacific,FRG,Fragile,DEUO,Germany,F004,Disaster Response,PRG009,Sponsorship Operations,S4001,Child Protection,2024,2024,1
+100274,Vanuatu Climate Resilience Strengthening Project,VUTO,Vanuatu,SAPO,South Asia & Pacific,FRG,Fragile,KORO,Korea,F001,Child Sponsorship,PRG014,Climate Resilience,S6001,Disaster Response,2026,2028,3
+100275,Bolivia Child Protection Community Project,BOLO,Bolivia,LCRO,Latin America & Caribbean,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG004,Child Protection,S4001,Child Protection,2022,2025,4
+100276,Bolivia Education Community Project,BOLO,Bolivia,LCRO,Latin America & Caribbean,DEV,Development,DEUO,Germany,F003,Private Non-Sponsorship,PRG001,Education,S1001,Education,2024,2025,2
+100277,Bolivia Economic Development Initiative,BOLO,Bolivia,LCRO,Latin America & Caribbean,DEV,Development,JPNO,Japan,F001,Child Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2023,2026,4
+100278,Bolivia Health & Nutrition Partnership,BOLO,Bolivia,LCRO,Latin America & Caribbean,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG002,Health & Nutrition,S2001,Health & Nutrition,2026,2028,3
+100279,Bolivia Education Initiative,BOLO,Bolivia,LCRO,Latin America & Caribbean,DEV,Development,UKOO,United Kingdom,F001,Child Sponsorship,PRG001,Education,S1001,Education,2024,2028,5
+100280,Bolivia Education Programme,BOLO,Bolivia,LCRO,Latin America & Caribbean,DEV,Development,AUSO,Australia,F001,Child Sponsorship,PRG001,Education,S1001,Education,2026,2029,4
+100281,Colombia Gender Equality Partnership,COLO,Colombia,LCRO,Latin America & Caribbean,FRG,Fragile,USAO,United States,F001,Child Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2022,2026,5
+100282,Colombia Sponsorship Operations Partnership,COLO,Colombia,LCRO,Latin America & Caribbean,FRG,Fragile,KORO,Korea,F002,Grants,PRG009,Sponsorship Operations,S4001,Child Protection,2026,2028,3
+100283,Colombia Health & Nutrition Partnership,COLO,Colombia,LCRO,Latin America & Caribbean,FRG,Fragile,CANO,Canada,F004,Disaster Response,PRG002,Health & Nutrition,S2001,Health & Nutrition,2024,2025,2
+100284,Colombia Advocacy Development Initiative,COLO,Colombia,LCRO,Latin America & Caribbean,FRG,Fragile,KORO,Korea,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2023,2023,1
+100285,Colombia Community Development Initiative,COLO,Colombia,LCRO,Latin America & Caribbean,FRG,Fragile,JPNO,Japan,F002,Grants,PRG008,Community Development,S5001,Livelihoods,2026,2026,1
+100286,Colombia Education Resilience Programme,COLO,Colombia,LCRO,Latin America & Caribbean,FRG,Fragile,USAO,United States,F002,Grants,PRG001,Education,S1001,Education,2022,2022,1
+100287,Colombia Emergency Response Programme,COLO,Colombia,LCRO,Latin America & Caribbean,FRG,Fragile,TAWO,Taiwan,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2025,2027,3
+100288,Costa Rica Gender Equality Resilience Programme,CRIO,Costa Rica,LCRO,Latin America & Caribbean,DEV,Development,DEUO,Germany,F002,Grants,PRG013,Gender Equality,S4001,Child Protection,2026,2028,3
+100289,Costa Rica Livelihoods Resilience Programme,CRIO,Costa Rica,LCRO,Latin America & Caribbean,DEV,Development,CANO,Canada,F003,Private Non-Sponsorship,PRG005,Livelihoods,S5001,Livelihoods,2025,2026,2
+100290,Costa Rica Climate Resilience Partnership,CRIO,Costa Rica,LCRO,Latin America & Caribbean,DEV,Development,KORO,Korea,F002,Grants,PRG014,Climate Resilience,S6001,Disaster Response,2026,2028,3
+100291,Costa Rica Gender Equality Community Project,CRIO,Costa Rica,LCRO,Latin America & Caribbean,DEV,Development,NZLO,New Zealand,F001,Child Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2024,2026,3
+100292,Costa Rica Advocacy Strengthening Project,CRIO,Costa Rica,LCRO,Latin America & Caribbean,DEV,Development,KORO,Korea,F001,Child Sponsorship,PRG011,Advocacy,S7001,Advocacy,2023,2027,5
+100293,Costa Rica Economic Development Partnership,CRIO,Costa Rica,LCRO,Latin America & Caribbean,DEV,Development,CANO,Canada,F003,Private Non-Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2023,2023,1
+100294,Costa Rica Climate Resilience Development Initiative,CRIO,Costa Rica,LCRO,Latin America & Caribbean,DEV,Development,CANO,Canada,F001,Child Sponsorship,PRG014,Climate Resilience,S6001,Disaster Response,2023,2025,3
+100295,Dominican Republic Advocacy Programme,DOMO,Dominican Republic,LCRO,Latin America & Caribbean,DEV,Development,USAO,United States,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2024,2024,1
+100296,Dominican Republic Gender Equality Programme,DOMO,Dominican Republic,LCRO,Latin America & Caribbean,DEV,Development,AUSO,Australia,F003,Private Non-Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2022,2022,1
+100297,Dominican Republic Livelihoods Community Project,DOMO,Dominican Republic,LCRO,Latin America & Caribbean,DEV,Development,DEUO,Germany,F003,Private Non-Sponsorship,PRG005,Livelihoods,S5001,Livelihoods,2023,2024,2
+100298,Dominican Republic Early Childhood Development Strengthening Project,DOMO,Dominican Republic,LCRO,Latin America & Caribbean,DEV,Development,CANO,Canada,F002,Grants,PRG015,Early Childhood Development,S1001,Education,2022,2023,2
+100299,Dominican Republic Early Childhood Development Development Initiative,DOMO,Dominican Republic,LCRO,Latin America & Caribbean,DEV,Development,DEUO,Germany,F001,Child Sponsorship,PRG015,Early Childhood Development,S1001,Education,2024,2027,4
+100300,Dominican Republic Community Development Community Project,DOMO,Dominican Republic,LCRO,Latin America & Caribbean,DEV,Development,JPNO,Japan,F001,Child Sponsorship,PRG008,Community Development,S5001,Livelihoods,2023,2025,3
+100301,Ecuador Economic Development Community Project,ECUO,Ecuador,LCRO,Latin America & Caribbean,DEV,Development,CANO,Canada,F003,Private Non-Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2022,2023,2
+100302,Ecuador Gender Equality Programme,ECUO,Ecuador,LCRO,Latin America & Caribbean,DEV,Development,DEUO,Germany,F001,Child Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2023,2026,4
+100303,Ecuador Community Development Partnership,ECUO,Ecuador,LCRO,Latin America & Caribbean,DEV,Development,DEUO,Germany,F001,Child Sponsorship,PRG008,Community Development,S5001,Livelihoods,2024,2026,3
+100304,Ecuador Advocacy Resilience Programme,ECUO,Ecuador,LCRO,Latin America & Caribbean,DEV,Development,NZLO,New Zealand,F001,Child Sponsorship,PRG011,Advocacy,S7001,Advocacy,2022,2026,5
+100305,Ecuador Gender Equality Impact Partnership,ECUO,Ecuador,LCRO,Latin America & Caribbean,DEV,Development,USAO,United States,F002,Grants,PRG013,Gender Equality,S4001,Child Protection,2023,2023,1
+100306,Ecuador Sponsorship Operations Strengthening Project,ECUO,Ecuador,LCRO,Latin America & Caribbean,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2024,2026,3
+100307,El Salvador Early Childhood Development Partnership,SLVO,El Salvador,LCRO,Latin America & Caribbean,FRG,Fragile,USAO,United States,F002,Grants,PRG015,Early Childhood Development,S1001,Education,2022,2022,1
+100308,El Salvador Community Development Development Initiative,SLVO,El Salvador,LCRO,Latin America & Caribbean,FRG,Fragile,USAO,United States,F002,Grants,PRG008,Community Development,S5001,Livelihoods,2023,2024,2
+100309,El Salvador Early Childhood Development Programme,SLVO,El Salvador,LCRO,Latin America & Caribbean,FRG,Fragile,CANO,Canada,F002,Grants,PRG015,Early Childhood Development,S1001,Education,2025,2026,2
+100310,El Salvador Disaster Risk Reduction Community Project,SLVO,El Salvador,LCRO,Latin America & Caribbean,FRG,Fragile,USAO,United States,F002,Grants,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2024,2024,1
+100311,El Salvador Early Childhood Development Strengthening Project,SLVO,El Salvador,LCRO,Latin America & Caribbean,FRG,Fragile,KORO,Korea,F003,Private Non-Sponsorship,PRG015,Early Childhood Development,S1001,Education,2022,2024,3
+100312,El Salvador Climate Resilience Resilience Programme,SLVO,El Salvador,LCRO,Latin America & Caribbean,FRG,Fragile,AUSO,Australia,F001,Child Sponsorship,PRG014,Climate Resilience,S6001,Disaster Response,2024,2027,4
+100313,El Salvador Emergency Response Community Project,SLVO,El Salvador,LCRO,Latin America & Caribbean,FRG,Fragile,UKOO,United Kingdom,F001,Child Sponsorship,PRG010,Emergency Response,S6001,Disaster Response,2022,2025,4
+100314,Guatemala Sponsorship Operations Resilience Programme,GTMO,Guatemala,LCRO,Latin America & Caribbean,FRG,Fragile,CANO,Canada,F002,Grants,PRG009,Sponsorship Operations,S4001,Child Protection,2025,2026,2
+100315,Guatemala Emergency Response Initiative,GTMO,Guatemala,LCRO,Latin America & Caribbean,FRG,Fragile,NZLO,New Zealand,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2023,2023,1
+100316,Guatemala WASH Programme,GTMO,Guatemala,LCRO,Latin America & Caribbean,FRG,Fragile,UKOO,United Kingdom,F002,Grants,PRG003,WASH,S3001,WASH,2026,2027,2
+100317,Guatemala Advocacy Programme,GTMO,Guatemala,LCRO,Latin America & Caribbean,FRG,Fragile,JPNO,Japan,F003,Private Non-Sponsorship,PRG011,Advocacy,S7001,Advocacy,2026,2028,3
+100318,Guatemala Economic Development Impact Partnership,GTMO,Guatemala,LCRO,Latin America & Caribbean,FRG,Fragile,CANO,Canada,F003,Private Non-Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2022,2024,3
+100319,Guatemala Emergency Response Strengthening Project,GTMO,Guatemala,LCRO,Latin America & Caribbean,FRG,Fragile,USAO,United States,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2026,2026,1
+100320,Guatemala Health & Nutrition Strengthening Project,GTMO,Guatemala,LCRO,Latin America & Caribbean,FRG,Fragile,CANO,Canada,F002,Grants,PRG002,Health & Nutrition,S2001,Health & Nutrition,2024,2025,2
+100321,Haiti Advocacy Partnership,HTIO,Haiti,LCRO,Latin America & Caribbean,EMR,Emergency,CANO,Canada,F004,Disaster Response,PRG011,Advocacy,S7001,Advocacy,2024,2025,2
+100322,Haiti Livelihoods Partnership,HTIO,Haiti,LCRO,Latin America & Caribbean,EMR,Emergency,AUSO,Australia,F002,Grants,PRG005,Livelihoods,S5001,Livelihoods,2022,2023,2
+100323,Haiti Health & Nutrition Programme,HTIO,Haiti,LCRO,Latin America & Caribbean,EMR,Emergency,TAWO,Taiwan,F004,Disaster Response,PRG002,Health & Nutrition,S2001,Health & Nutrition,2025,2026,2
+100324,Haiti Emergency Response Community Project,HTIO,Haiti,LCRO,Latin America & Caribbean,EMR,Emergency,CANO,Canada,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2025,2025,1
+100325,Haiti Advocacy Development Initiative,HTIO,Haiti,LCRO,Latin America & Caribbean,EMR,Emergency,NZLO,New Zealand,F004,Disaster Response,PRG011,Advocacy,S7001,Advocacy,2022,2023,2
+100326,Haiti Livelihoods Initiative,HTIO,Haiti,LCRO,Latin America & Caribbean,EMR,Emergency,SGPO,Singapore,F002,Grants,PRG005,Livelihoods,S5001,Livelihoods,2023,2024,2
+100327,Honduras Climate Resilience Programme,HNDO,Honduras,LCRO,Latin America & Caribbean,FRG,Fragile,KORO,Korea,F002,Grants,PRG014,Climate Resilience,S6001,Disaster Response,2026,2028,3
+100328,Honduras Emergency Response Community Project,HNDO,Honduras,LCRO,Latin America & Caribbean,FRG,Fragile,KORO,Korea,F003,Private Non-Sponsorship,PRG010,Emergency Response,S6001,Disaster Response,2022,2023,2
+100329,Honduras Sponsorship Operations Community Project,HNDO,Honduras,LCRO,Latin America & Caribbean,FRG,Fragile,DEUO,Germany,F001,Child Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2024,2027,4
+100330,Honduras Advocacy Impact Partnership,HNDO,Honduras,LCRO,Latin America & Caribbean,FRG,Fragile,KORO,Korea,F001,Child Sponsorship,PRG011,Advocacy,S7001,Advocacy,2025,2027,3
+100331,Honduras Gender Equality Strengthening Project,HNDO,Honduras,LCRO,Latin America & Caribbean,FRG,Fragile,SGPO,Singapore,F001,Child Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2025,2029,5
+100332,Honduras Education Resilience Programme,HNDO,Honduras,LCRO,Latin America & Caribbean,FRG,Fragile,USAO,United States,F002,Grants,PRG001,Education,S1001,Education,2022,2022,1
+100333,Mexico Early Childhood Development Community Project,MEXO,Mexico,LCRO,Latin America & Caribbean,DEV,Development,KORO,Korea,F002,Grants,PRG015,Early Childhood Development,S1001,Education,2023,2024,2
+100334,Mexico Gender Equality Impact Partnership,MEXO,Mexico,LCRO,Latin America & Caribbean,DEV,Development,KORO,Korea,F001,Child Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2026,2030,5
+100335,Mexico Advocacy Development Initiative,MEXO,Mexico,LCRO,Latin America & Caribbean,DEV,Development,CANO,Canada,F001,Child Sponsorship,PRG011,Advocacy,S7001,Advocacy,2022,2024,3
+100336,Mexico Advocacy Initiative,MEXO,Mexico,LCRO,Latin America & Caribbean,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG011,Advocacy,S7001,Advocacy,2025,2027,3
+100337,Mexico Early Childhood Development Development Initiative,MEXO,Mexico,LCRO,Latin America & Caribbean,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG015,Early Childhood Development,S1001,Education,2024,2026,3
+100338,Mexico Advocacy Impact Partnership,MEXO,Mexico,LCRO,Latin America & Caribbean,DEV,Development,USAO,United States,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2025,2025,1
+100339,Mexico Education Partnership,MEXO,Mexico,LCRO,Latin America & Caribbean,DEV,Development,USAO,United States,F002,Grants,PRG001,Education,S1001,Education,2022,2024,3
+100340,Nicaragua Sponsorship Operations Initiative,NICO,Nicaragua,LCRO,Latin America & Caribbean,FRG,Fragile,KORO,Korea,F001,Child Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2023,2027,5
+100341,Nicaragua Advocacy Community Project,NICO,Nicaragua,LCRO,Latin America & Caribbean,FRG,Fragile,CANO,Canada,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2022,2023,2
+100342,Nicaragua Child Protection Impact Partnership,NICO,Nicaragua,LCRO,Latin America & Caribbean,FRG,Fragile,NZLO,New Zealand,F001,Child Sponsorship,PRG004,Child Protection,S4001,Child Protection,2023,2025,3
+100343,Nicaragua Emergency Response Initiative,NICO,Nicaragua,LCRO,Latin America & Caribbean,FRG,Fragile,AUSO,Australia,F003,Private Non-Sponsorship,PRG010,Emergency Response,S6001,Disaster Response,2026,2028,3
+100344,Nicaragua Child Protection Community Project,NICO,Nicaragua,LCRO,Latin America & Caribbean,FRG,Fragile,KORO,Korea,F003,Private Non-Sponsorship,PRG004,Child Protection,S4001,Child Protection,2026,2026,1
+100345,Nicaragua Community Development Partnership,NICO,Nicaragua,LCRO,Latin America & Caribbean,FRG,Fragile,UKOO,United Kingdom,F001,Child Sponsorship,PRG008,Community Development,S5001,Livelihoods,2022,2026,5
+100346,Peru Livelihoods Programme,PERO,Peru,LCRO,Latin America & Caribbean,DEV,Development,UKOO,United Kingdom,F003,Private Non-Sponsorship,PRG005,Livelihoods,S5001,Livelihoods,2023,2023,1
+100347,Peru Livelihoods Initiative,PERO,Peru,LCRO,Latin America & Caribbean,DEV,Development,CANO,Canada,F002,Grants,PRG005,Livelihoods,S5001,Livelihoods,2022,2024,3
+100348,Peru Community Development Strengthening Project,PERO,Peru,LCRO,Latin America & Caribbean,DEV,Development,KORO,Korea,F001,Child Sponsorship,PRG008,Community Development,S5001,Livelihoods,2025,2027,3
+100349,Peru Gender Equality Development Initiative,PERO,Peru,LCRO,Latin America & Caribbean,DEV,Development,DEUO,Germany,F003,Private Non-Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2023,2024,2
+100350,Peru Climate Resilience Partnership,PERO,Peru,LCRO,Latin America & Caribbean,DEV,Development,NZLO,New Zealand,F002,Grants,PRG014,Climate Resilience,S6001,Disaster Response,2024,2024,1
+100351,Venezuela WASH Resilience Programme,VENO,Venezuela,LCRO,Latin America & Caribbean,EMR,Emergency,NZLO,New Zealand,F004,Disaster Response,PRG003,WASH,S3001,WASH,2023,2024,2
+100352,Venezuela WASH Partnership,VENO,Venezuela,LCRO,Latin America & Caribbean,EMR,Emergency,NZLO,New Zealand,F002,Grants,PRG003,WASH,S3001,WASH,2024,2026,3
+100353,Venezuela Child Protection Initiative,VENO,Venezuela,LCRO,Latin America & Caribbean,EMR,Emergency,KORO,Korea,F003,Private Non-Sponsorship,PRG004,Child Protection,S4001,Child Protection,2022,2024,3
+100354,Venezuela Education Resilience Programme,VENO,Venezuela,LCRO,Latin America & Caribbean,EMR,Emergency,USAO,United States,F004,Disaster Response,PRG001,Education,S1001,Education,2024,2024,1
+100355,Venezuela Gender Equality Development Initiative,VENO,Venezuela,LCRO,Latin America & Caribbean,EMR,Emergency,KORO,Korea,F002,Grants,PRG013,Gender Equality,S4001,Child Protection,2025,2026,2
+100356,Venezuela Gender Equality Programme,VENO,Venezuela,LCRO,Latin America & Caribbean,EMR,Emergency,AUSO,Australia,F003,Private Non-Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2022,2022,1
+100357,Venezuela Emergency Response Partnership,VENO,Venezuela,LCRO,Latin America & Caribbean,EMR,Emergency,UKOO,United Kingdom,F004,Disaster Response,PRG010,Emergency Response,S6001,Disaster Response,2022,2023,2
+100358,Afghanistan Faith & Development Partnership,AFGO,Afghanistan,MEEO,Middle East & Eastern Europe,EMR,Emergency,USAO,United States,F002,Grants,PRG012,Faith & Development,S7001,Advocacy,2025,2027,3
+100359,Afghanistan WASH Partnership,AFGO,Afghanistan,MEEO,Middle East & Eastern Europe,EMR,Emergency,USAO,United States,F003,Private Non-Sponsorship,PRG003,WASH,S3001,WASH,2022,2022,1
+100360,Afghanistan Education Programme,AFGO,Afghanistan,MEEO,Middle East & Eastern Europe,EMR,Emergency,KORO,Korea,F002,Grants,PRG001,Education,S1001,Education,2024,2024,1
+100361,Afghanistan Advocacy Resilience Programme,AFGO,Afghanistan,MEEO,Middle East & Eastern Europe,EMR,Emergency,JPNO,Japan,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2024,2024,1
+100362,Afghanistan Advocacy Partnership,AFGO,Afghanistan,MEEO,Middle East & Eastern Europe,EMR,Emergency,USAO,United States,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2023,2023,1
+100363,Afghanistan Climate Resilience Community Project,AFGO,Afghanistan,MEEO,Middle East & Eastern Europe,EMR,Emergency,AUSO,Australia,F004,Disaster Response,PRG014,Climate Resilience,S6001,Disaster Response,2025,2025,1
+100364,Albania Economic Development Partnership,ALBO,Albania,MEEO,Middle East & Eastern Europe,DEV,Development,USAO,United States,F001,Child Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2026,2029,4
+100365,Albania Gender Equality Strengthening Project,ALBO,Albania,MEEO,Middle East & Eastern Europe,DEV,Development,USAO,United States,F002,Grants,PRG013,Gender Equality,S4001,Child Protection,2024,2025,2
+100366,Albania Gender Equality Community Project,ALBO,Albania,MEEO,Middle East & Eastern Europe,DEV,Development,KORO,Korea,F001,Child Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2024,2027,4
+100367,Albania Education Impact Partnership,ALBO,Albania,MEEO,Middle East & Eastern Europe,DEV,Development,HKGO,Hong Kong,F003,Private Non-Sponsorship,PRG001,Education,S1001,Education,2025,2025,1
+100368,Albania Child Protection Programme,ALBO,Albania,MEEO,Middle East & Eastern Europe,DEV,Development,DEUO,Germany,F001,Child Sponsorship,PRG004,Child Protection,S4001,Child Protection,2025,2029,5
+100369,Albania Early Childhood Development Development Initiative,ALBO,Albania,MEEO,Middle East & Eastern Europe,DEV,Development,CANO,Canada,F001,Child Sponsorship,PRG015,Early Childhood Development,S1001,Education,2024,2027,4
+100370,Albania Education Initiative,ALBO,Albania,MEEO,Middle East & Eastern Europe,DEV,Development,CANO,Canada,F001,Child Sponsorship,PRG001,Education,S1001,Education,2023,2027,5
+100371,Armenia Economic Development Impact Partnership,ARMO,Armenia,MEEO,Middle East & Eastern Europe,FRG,Fragile,CANO,Canada,F001,Child Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2023,2026,4
+100372,Armenia Child Protection Development Initiative,ARMO,Armenia,MEEO,Middle East & Eastern Europe,FRG,Fragile,DEUO,Germany,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2024,2026,3
+100373,Armenia WASH Initiative,ARMO,Armenia,MEEO,Middle East & Eastern Europe,FRG,Fragile,NZLO,New Zealand,F002,Grants,PRG003,WASH,S3001,WASH,2024,2025,2
+100374,Armenia Climate Resilience Impact Partnership,ARMO,Armenia,MEEO,Middle East & Eastern Europe,FRG,Fragile,UKOO,United Kingdom,F002,Grants,PRG014,Climate Resilience,S6001,Disaster Response,2025,2025,1
+100375,Armenia Early Childhood Development Development Initiative,ARMO,Armenia,MEEO,Middle East & Eastern Europe,FRG,Fragile,CANO,Canada,F002,Grants,PRG015,Early Childhood Development,S1001,Education,2022,2024,3
+100376,Armenia Advocacy Development Initiative,ARMO,Armenia,MEEO,Middle East & Eastern Europe,FRG,Fragile,HKGO,Hong Kong,F003,Private Non-Sponsorship,PRG011,Advocacy,S7001,Advocacy,2023,2023,1
+100377,Armenia Livelihoods Strengthening Project,ARMO,Armenia,MEEO,Middle East & Eastern Europe,FRG,Fragile,KORO,Korea,F002,Grants,PRG005,Livelihoods,S5001,Livelihoods,2023,2025,3
+100378,Bosnia and Herzegovina Disaster Risk Reduction Development Initiative,BIHO,Bosnia and Herzegovina,MEEO,Middle East & Eastern Europe,FRG,Fragile,KORO,Korea,F001,Child Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2022,2026,5
+100379,Bosnia and Herzegovina Climate Resilience Strengthening Project,BIHO,Bosnia and Herzegovina,MEEO,Middle East & Eastern Europe,FRG,Fragile,DEUO,Germany,F001,Child Sponsorship,PRG014,Climate Resilience,S6001,Disaster Response,2023,2027,5
+100380,Bosnia and Herzegovina Climate Resilience Initiative,BIHO,Bosnia and Herzegovina,MEEO,Middle East & Eastern Europe,FRG,Fragile,USAO,United States,F002,Grants,PRG014,Climate Resilience,S6001,Disaster Response,2022,2024,3
+100381,Bosnia and Herzegovina Child Protection Partnership,BIHO,Bosnia and Herzegovina,MEEO,Middle East & Eastern Europe,FRG,Fragile,AUSO,Australia,F001,Child Sponsorship,PRG004,Child Protection,S4001,Child Protection,2024,2028,5
+100382,Bosnia and Herzegovina Community Development Initiative,BIHO,Bosnia and Herzegovina,MEEO,Middle East & Eastern Europe,FRG,Fragile,USAO,United States,F002,Grants,PRG008,Community Development,S5001,Livelihoods,2022,2024,3
+100383,Bosnia and Herzegovina Climate Resilience Development Initiative,BIHO,Bosnia and Herzegovina,MEEO,Middle East & Eastern Europe,FRG,Fragile,CANO,Canada,F004,Disaster Response,PRG014,Climate Resilience,S6001,Disaster Response,2026,2026,1
+100384,Georgia Economic Development Partnership,GEOO,Georgia,MEEO,Middle East & Eastern Europe,FRG,Fragile,JPNO,Japan,F002,Grants,PRG007,Economic Development,S5001,Livelihoods,2023,2023,1
+100385,Georgia Economic Development Impact Partnership,GEOO,Georgia,MEEO,Middle East & Eastern Europe,FRG,Fragile,HKGO,Hong Kong,F002,Grants,PRG007,Economic Development,S5001,Livelihoods,2023,2024,2
+100386,Georgia Health & Nutrition Development Initiative,GEOO,Georgia,MEEO,Middle East & Eastern Europe,FRG,Fragile,KORO,Korea,F003,Private Non-Sponsorship,PRG002,Health & Nutrition,S2001,Health & Nutrition,2026,2027,2
+100387,Georgia Early Childhood Development Initiative,GEOO,Georgia,MEEO,Middle East & Eastern Europe,FRG,Fragile,UKOO,United Kingdom,F002,Grants,PRG015,Early Childhood Development,S1001,Education,2025,2026,2
+100388,Georgia Economic Development Strengthening Project,GEOO,Georgia,MEEO,Middle East & Eastern Europe,FRG,Fragile,USAO,United States,F001,Child Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2026,2029,4
+100389,Georgia Emergency Response Impact Partnership,GEOO,Georgia,MEEO,Middle East & Eastern Europe,FRG,Fragile,DEUO,Germany,F004,Disaster Response,PRG010,Emergency Response,S6001,Disaster Response,2022,2023,2
+100390,Iraq Livelihoods Partnership,IRQO,Iraq,MEEO,Middle East & Eastern Europe,EMR,Emergency,DEUO,Germany,F002,Grants,PRG005,Livelihoods,S5001,Livelihoods,2026,2026,1
+100391,Iraq Disaster Risk Reduction Partnership,IRQO,Iraq,MEEO,Middle East & Eastern Europe,EMR,Emergency,TAWO,Taiwan,F003,Private Non-Sponsorship,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2024,2026,3
+100392,Iraq Community Development Initiative,IRQO,Iraq,MEEO,Middle East & Eastern Europe,EMR,Emergency,CANO,Canada,F004,Disaster Response,PRG008,Community Development,S5001,Livelihoods,2025,2026,2
+100393,Iraq Education Community Project,IRQO,Iraq,MEEO,Middle East & Eastern Europe,EMR,Emergency,KORO,Korea,F001,Child Sponsorship,PRG001,Education,S1001,Education,2022,2024,3
+100394,Iraq Livelihoods Strengthening Project,IRQO,Iraq,MEEO,Middle East & Eastern Europe,EMR,Emergency,USAO,United States,F003,Private Non-Sponsorship,PRG005,Livelihoods,S5001,Livelihoods,2023,2025,3
+100395,Jordan Education Initiative,JORO,Jordan,MEEO,Middle East & Eastern Europe,FRG,Fragile,AUSO,Australia,F002,Grants,PRG001,Education,S1001,Education,2025,2027,3
+100396,Jordan Child Protection Resilience Programme,JORO,Jordan,MEEO,Middle East & Eastern Europe,FRG,Fragile,KORO,Korea,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2025,2025,1
+100397,Jordan Health & Nutrition Resilience Programme,JORO,Jordan,MEEO,Middle East & Eastern Europe,FRG,Fragile,KORO,Korea,F001,Child Sponsorship,PRG002,Health & Nutrition,S2001,Health & Nutrition,2025,2027,3
+100398,Jordan WASH Development Initiative,JORO,Jordan,MEEO,Middle East & Eastern Europe,FRG,Fragile,SGPO,Singapore,F003,Private Non-Sponsorship,PRG003,WASH,S3001,WASH,2026,2027,2
+100399,Jordan Faith & Development Community Project,JORO,Jordan,MEEO,Middle East & Eastern Europe,FRG,Fragile,HKGO,Hong Kong,F002,Grants,PRG012,Faith & Development,S7001,Advocacy,2026,2026,1
+100400,Jordan WASH Resilience Programme,JORO,Jordan,MEEO,Middle East & Eastern Europe,FRG,Fragile,DEUO,Germany,F002,Grants,PRG003,WASH,S3001,WASH,2022,2022,1
+100401,Jordan Climate Resilience Development Initiative,JORO,Jordan,MEEO,Middle East & Eastern Europe,FRG,Fragile,USAO,United States,F001,Child Sponsorship,PRG014,Climate Resilience,S6001,Disaster Response,2026,2028,3
+100402,Lebanon Advocacy Resilience Programme,LBNO,Lebanon,MEEO,Middle East & Eastern Europe,EMR,Emergency,UKOO,United Kingdom,F002,Grants,PRG011,Advocacy,S7001,Advocacy,2024,2026,3
+100403,Lebanon Early Childhood Development Programme,LBNO,Lebanon,MEEO,Middle East & Eastern Europe,EMR,Emergency,KORO,Korea,F004,Disaster Response,PRG015,Early Childhood Development,S1001,Education,2024,2025,2
+100404,Lebanon WASH Resilience Programme,LBNO,Lebanon,MEEO,Middle East & Eastern Europe,EMR,Emergency,DEUO,Germany,F003,Private Non-Sponsorship,PRG003,WASH,S3001,WASH,2024,2026,3
+100405,Lebanon Economic Development Development Initiative,LBNO,Lebanon,MEEO,Middle East & Eastern Europe,EMR,Emergency,KORO,Korea,F003,Private Non-Sponsorship,PRG007,Economic Development,S5001,Livelihoods,2022,2022,1
+100406,Lebanon Livelihoods Strengthening Project,LBNO,Lebanon,MEEO,Middle East & Eastern Europe,EMR,Emergency,SGPO,Singapore,F004,Disaster Response,PRG005,Livelihoods,S5001,Livelihoods,2024,2024,1
+100407,Lebanon Early Childhood Development Community Project,LBNO,Lebanon,MEEO,Middle East & Eastern Europe,EMR,Emergency,NZLO,New Zealand,F003,Private Non-Sponsorship,PRG015,Early Childhood Development,S1001,Education,2026,2027,2
+100408,Lebanon Disaster Risk Reduction Impact Partnership,LBNO,Lebanon,MEEO,Middle East & Eastern Europe,EMR,Emergency,USAO,United States,F002,Grants,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2025,2025,1
+100409,Moldova Health & Nutrition Resilience Programme,MDAO,Moldova,MEEO,Middle East & Eastern Europe,FRG,Fragile,NZLO,New Zealand,F001,Child Sponsorship,PRG002,Health & Nutrition,S2001,Health & Nutrition,2024,2028,5
+100410,Moldova Livelihoods Impact Partnership,MDAO,Moldova,MEEO,Middle East & Eastern Europe,FRG,Fragile,SGPO,Singapore,F002,Grants,PRG005,Livelihoods,S5001,Livelihoods,2024,2026,3
+100411,Moldova WASH Partnership,MDAO,Moldova,MEEO,Middle East & Eastern Europe,FRG,Fragile,KORO,Korea,F001,Child Sponsorship,PRG003,WASH,S3001,WASH,2024,2026,3
+100412,Moldova Gender Equality Development Initiative,MDAO,Moldova,MEEO,Middle East & Eastern Europe,FRG,Fragile,JPNO,Japan,F004,Disaster Response,PRG013,Gender Equality,S4001,Child Protection,2024,2025,2
+100413,Moldova Child Protection Community Project,MDAO,Moldova,MEEO,Middle East & Eastern Europe,FRG,Fragile,USAO,United States,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2026,2026,1
+100414,Moldova Economic Development Initiative,MDAO,Moldova,MEEO,Middle East & Eastern Europe,FRG,Fragile,KORO,Korea,F004,Disaster Response,PRG007,Economic Development,S5001,Livelihoods,2025,2025,1
+100415,Moldova WASH Community Project,MDAO,Moldova,MEEO,Middle East & Eastern Europe,FRG,Fragile,JPNO,Japan,F002,Grants,PRG003,WASH,S3001,WASH,2026,2026,1
+100416,West Bank Faith & Development Development Initiative,PSEO,West Bank,MEEO,Middle East & Eastern Europe,EMR,Emergency,UKOO,United Kingdom,F004,Disaster Response,PRG012,Faith & Development,S7001,Advocacy,2026,2026,1
+100417,West Bank Education Initiative,PSEO,West Bank,MEEO,Middle East & Eastern Europe,EMR,Emergency,USAO,United States,F004,Disaster Response,PRG001,Education,S1001,Education,2022,2022,1
+100418,West Bank Disaster Risk Reduction Partnership,PSEO,West Bank,MEEO,Middle East & Eastern Europe,EMR,Emergency,AUSO,Australia,F002,Grants,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2022,2023,2
+100419,West Bank Emergency Response Impact Partnership,PSEO,West Bank,MEEO,Middle East & Eastern Europe,EMR,Emergency,TAWO,Taiwan,F004,Disaster Response,PRG010,Emergency Response,S6001,Disaster Response,2024,2024,1
+100420,West Bank Faith & Development Partnership,PSEO,West Bank,MEEO,Middle East & Eastern Europe,EMR,Emergency,AUSO,Australia,F002,Grants,PRG012,Faith & Development,S7001,Advocacy,2026,2026,1
+100421,West Bank Child Protection Resilience Programme,PSEO,West Bank,MEEO,Middle East & Eastern Europe,EMR,Emergency,AUSO,Australia,F004,Disaster Response,PRG004,Child Protection,S4001,Child Protection,2022,2022,1
+100422,West Bank Economic Development Strengthening Project,PSEO,West Bank,MEEO,Middle East & Eastern Europe,EMR,Emergency,KORO,Korea,F002,Grants,PRG007,Economic Development,S5001,Livelihoods,2022,2022,1
+100423,Syria Emergency Response Development Initiative,SYRO,Syria,MEEO,Middle East & Eastern Europe,EMR,Emergency,AUSO,Australia,F001,Child Sponsorship,PRG010,Emergency Response,S6001,Disaster Response,2023,2027,5
+100424,Syria Emergency Response Partnership,SYRO,Syria,MEEO,Middle East & Eastern Europe,EMR,Emergency,UKOO,United Kingdom,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2022,2022,1
+100425,Syria Emergency Response Impact Partnership,SYRO,Syria,MEEO,Middle East & Eastern Europe,EMR,Emergency,USAO,United States,F004,Disaster Response,PRG010,Emergency Response,S6001,Disaster Response,2022,2023,2
+100426,Syria WASH Programme,SYRO,Syria,MEEO,Middle East & Eastern Europe,EMR,Emergency,USAO,United States,F004,Disaster Response,PRG003,WASH,S3001,WASH,2025,2026,2
+100427,Syria Health & Nutrition Development Initiative,SYRO,Syria,MEEO,Middle East & Eastern Europe,EMR,Emergency,KORO,Korea,F002,Grants,PRG002,Health & Nutrition,S2001,Health & Nutrition,2022,2024,3
+100428,Syria Early Childhood Development Initiative,SYRO,Syria,MEEO,Middle East & Eastern Europe,EMR,Emergency,USAO,United States,F004,Disaster Response,PRG015,Early Childhood Development,S1001,Education,2022,2023,2
+100429,Syria Climate Resilience Strengthening Project,SYRO,Syria,MEEO,Middle East & Eastern Europe,EMR,Emergency,KORO,Korea,F004,Disaster Response,PRG014,Climate Resilience,S6001,Disaster Response,2022,2023,2
+100430,Türkiye Early Childhood Development Initiative,TURO,Türkiye,MEEO,Middle East & Eastern Europe,FRG,Fragile,HKGO,Hong Kong,F002,Grants,PRG015,Early Childhood Development,S1001,Education,2022,2023,2
+100431,Türkiye Child Protection Resilience Programme,TURO,Türkiye,MEEO,Middle East & Eastern Europe,FRG,Fragile,JPNO,Japan,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2025,2026,2
+100432,Türkiye Sponsorship Operations Programme,TURO,Türkiye,MEEO,Middle East & Eastern Europe,FRG,Fragile,USAO,United States,F001,Child Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2026,2028,3
+100433,Türkiye Early Childhood Development Strengthening Project,TURO,Türkiye,MEEO,Middle East & Eastern Europe,FRG,Fragile,DEUO,Germany,F001,Child Sponsorship,PRG015,Early Childhood Development,S1001,Education,2022,2026,5
+100434,Türkiye Gender Equality Programme,TURO,Türkiye,MEEO,Middle East & Eastern Europe,FRG,Fragile,DEUO,Germany,F003,Private Non-Sponsorship,PRG013,Gender Equality,S4001,Child Protection,2023,2025,3
+100435,Türkiye Advocacy Resilience Programme,TURO,Türkiye,MEEO,Middle East & Eastern Europe,FRG,Fragile,CANO,Canada,F003,Private Non-Sponsorship,PRG011,Advocacy,S7001,Advocacy,2026,2027,2
+100436,Türkiye Sponsorship Operations Community Project,TURO,Türkiye,MEEO,Middle East & Eastern Europe,FRG,Fragile,NZLO,New Zealand,F001,Child Sponsorship,PRG009,Sponsorship Operations,S4001,Child Protection,2024,2026,3
+100437,Ukraine Health & Nutrition Initiative,UKRO,Ukraine,MEEO,Middle East & Eastern Europe,EMR,Emergency,HKGO,Hong Kong,F003,Private Non-Sponsorship,PRG002,Health & Nutrition,S2001,Health & Nutrition,2022,2022,1
+100438,Ukraine Livelihoods Programme,UKRO,Ukraine,MEEO,Middle East & Eastern Europe,EMR,Emergency,CANO,Canada,F002,Grants,PRG005,Livelihoods,S5001,Livelihoods,2026,2026,1
+100439,Ukraine Emergency Response Partnership,UKRO,Ukraine,MEEO,Middle East & Eastern Europe,EMR,Emergency,JPNO,Japan,F002,Grants,PRG010,Emergency Response,S6001,Disaster Response,2025,2025,1
+100440,Ukraine Health & Nutrition Resilience Programme,UKRO,Ukraine,MEEO,Middle East & Eastern Europe,EMR,Emergency,DEUO,Germany,F002,Grants,PRG002,Health & Nutrition,S2001,Health & Nutrition,2025,2025,1
+100441,Ukraine Emergency Response Resilience Programme,UKRO,Ukraine,MEEO,Middle East & Eastern Europe,EMR,Emergency,UKOO,United Kingdom,F003,Private Non-Sponsorship,PRG010,Emergency Response,S6001,Disaster Response,2023,2023,1
+100442,Ukraine Health & Nutrition Development Initiative,UKRO,Ukraine,MEEO,Middle East & Eastern Europe,EMR,Emergency,CANO,Canada,F001,Child Sponsorship,PRG002,Health & Nutrition,S2001,Health & Nutrition,2022,2026,5
+100443,Ukraine Community Development Community Project,UKRO,Ukraine,MEEO,Middle East & Eastern Europe,EMR,Emergency,AUSO,Australia,F002,Grants,PRG008,Community Development,S5001,Livelihoods,2025,2027,3
+100444,Yemen Child Protection Strengthening Project,YEMO,Yemen,MEEO,Middle East & Eastern Europe,EMR,Emergency,USAO,United States,F002,Grants,PRG004,Child Protection,S4001,Child Protection,2026,2027,2
+100445,Yemen Early Childhood Development Impact Partnership,YEMO,Yemen,MEEO,Middle East & Eastern Europe,EMR,Emergency,AUSO,Australia,F004,Disaster Response,PRG015,Early Childhood Development,S1001,Education,2023,2024,2
+100446,Yemen Livelihoods Resilience Programme,YEMO,Yemen,MEEO,Middle East & Eastern Europe,EMR,Emergency,UKOO,United Kingdom,F003,Private Non-Sponsorship,PRG005,Livelihoods,S5001,Livelihoods,2023,2023,1
+100447,Yemen Economic Development Initiative,YEMO,Yemen,MEEO,Middle East & Eastern Europe,EMR,Emergency,UKOO,United Kingdom,F004,Disaster Response,PRG007,Economic Development,S5001,Livelihoods,2026,2027,2
+100448,Yemen Livelihoods Initiative,YEMO,Yemen,MEEO,Middle East & Eastern Europe,EMR,Emergency,KORO,Korea,F002,Grants,PRG005,Livelihoods,S5001,Livelihoods,2025,2025,1
+100449,Yemen Disaster Risk Reduction Community Project,YEMO,Yemen,MEEO,Middle East & Eastern Europe,EMR,Emergency,AUSO,Australia,F002,Grants,PRG006,Disaster Risk Reduction,S6001,Disaster Response,2025,2025,1
+100450,Yemen Climate Resilience Programme,YEMO,Yemen,MEEO,Middle East & Eastern Europe,EMR,Emergency,KORO,Korea,F004,Disaster Response,PRG014,Climate Resilience,S6001,Disaster Response,2023,2024,2

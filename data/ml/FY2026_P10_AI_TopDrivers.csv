@@ -1,0 +1,628 @@
+ProjectNumber,DriverRank,Driver,DriverField,DriverValue,SHAPImpact,SHAPImpactPP,Direction
+100004,1,Forecast Consumption %,ForecastConsumptionPct,62.5%,-0.058710205718582695,-5.87102057185827,Lowers predicted utilization
+100004,2,Burn Rate Index,BurnRateIndex,0.74x,-0.02226664904402638,-2.226664904402638,Lowers predicted utilization
+100004,3,Budget Utilization,BudgetUtilization,61.7%,-0.02045035779719123,-2.045035779719123,Lowers predicted utilization
+100009,1,Forecast Consumption %,ForecastConsumptionPct,72.4%,-0.03173554519923179,-3.173554519923179,Lowers predicted utilization
+100009,2,Remaining Budget,RemainingBudget,"1,047,971",-0.0208802419656637,-2.0880241965663697,Lowers predicted utilization
+100009,3,Budget Utilization,BudgetUtilization,71.1%,-0.015225602300224057,-1.5225602300224057,Lowers predicted utilization
+100012,1,Forecast Consumption %,ForecastConsumptionPct,67.2%,-0.033064241828794444,-3.3064241828794443,Lowers predicted utilization
+100012,2,Prior Period Spend,PriorPeriodSpend,"385,821",0.022235726881790475,2.2235726881790474,Raises predicted utilization
+100012,3,Burn Rate Index,BurnRateIndex,0.81x,-0.019062670079623655,-1.9062670079623656,Lowers predicted utilization
+100013,1,Current Period Spend,PeriodSpend,"678,102",0.028280028897151685,2.8280028897151683,Raises predicted utilization
+100013,2,Burn Rate Index,BurnRateIndex,1.17x,0.023743181155041357,2.3743181155041357,Raises predicted utilization
+100013,3,Forecast Consumption %,ForecastConsumptionPct,94.8%,0.018894527132690533,1.8894527132690533,Raises predicted utilization
+100015,1,Prior Period Spend,PriorPeriodSpend,"41,900",-0.03710785438033789,-3.710785438033789,Lowers predicted utilization
+100015,2,Current Period Spend,PeriodSpend,"40,788",-0.023972882332563537,-2.397288233256354,Lowers predicted utilization
+100015,3,Burn Rate Index,BurnRateIndex,0.89x,-0.01619315530751963,-1.6193155307519629,Lowers predicted utilization
+100016,1,Forecast Consumption %,ForecastConsumptionPct,83.2%,0.018730414852362792,1.8730414852362793,Raises predicted utilization
+100016,2,Current Period Spend,PeriodSpend,"63,541",-0.018038934910522133,-1.8038934910522133,Lowers predicted utilization
+100016,3,Remaining Budget,RemainingBudget,"130,612",0.014720800689366754,1.4720800689366753,Raises predicted utilization
+100018,1,Current Period Spend,PeriodSpend,"543,480",0.04581809472977688,4.581809472977688,Raises predicted utilization
+100018,2,Prior Period Spend,PriorPeriodSpend,"505,313",0.03149997421537693,3.149997421537693,Raises predicted utilization
+100018,3,Remaining Budget,RemainingBudget,"1,166,886",-0.012796212971228507,-1.2796212971228507,Lowers predicted utilization
+100019,1,Burn Rate Index,BurnRateIndex,1.11x,0.027880479152794863,2.788047915279486,Raises predicted utilization
+100019,2,Budget Utilization,BudgetUtilization,92.7%,0.022591376838727764,2.2591376838727766,Raises predicted utilization
+100019,3,Forecast Consumption %,ForecastConsumptionPct,92.7%,0.01959975348880141,1.959975348880141,Raises predicted utilization
+100021,1,Remaining Budget,RemainingBudget,"70,706",0.034865773009490696,3.4865773009490697,Raises predicted utilization
+100021,2,Burn Rate Index,BurnRateIndex,1.11x,0.027011482438276252,2.701148243827625,Raises predicted utilization
+100021,3,Forecast Consumption %,ForecastConsumptionPct,92.9%,0.02177962842090591,2.177962842090591,Raises predicted utilization
+100022,1,Current Period Spend,PeriodSpend,"303,524",0.018784013097851538,1.8784013097851537,Raises predicted utilization
+100022,2,Forecast Consumption %,ForecastConsumptionPct,83.9%,0.018115581821737867,1.8115581821737867,Raises predicted utilization
+100022,3,Burn Rate Index,BurnRateIndex,1.00x,0.011780163337202757,1.1780163337202756,Raises predicted utilization
+100023,1,Forecast Consumption %,ForecastConsumptionPct,67.4%,-0.04601935864470346,-4.601935864470346,Lowers predicted utilization
+100023,2,Burn Rate Index,BurnRateIndex,0.81x,-0.02296460028959014,-2.296460028959014,Lowers predicted utilization
+100023,3,Budget Utilization,BudgetUtilization,67.4%,-0.019561963539260513,-1.9561963539260514,Lowers predicted utilization
+100024,1,Current Period Spend,PeriodSpend,"74,176",-0.02401963749811391,-2.401963749811391,Lowers predicted utilization
+100024,2,Prior Period Spend,PriorPeriodSpend,"81,958",-0.015170071497680704,-1.5170071497680704,Lowers predicted utilization
+100024,3,Remaining Budget,RemainingBudget,"195,110",0.01081405491755692,1.081405491755692,Raises predicted utilization
+100026,1,National Office Forecast,NOForecast,"4,167,000",-0.02008986664813738,-2.008986664813738,Lowers predicted utilization
+100026,2,Remaining Budget,RemainingBudget,"954,048",-0.01296406442623641,-1.296406442623641,Lowers predicted utilization
+100026,3,Budget Utilization,BudgetUtilization,77.1%,-0.008112744191669907,-0.8112744191669907,Lowers predicted utilization
+100027,1,Forecast Consumption %,ForecastConsumptionPct,82.2%,0.0176564580874446,1.76564580874446,Raises predicted utilization
+100027,2,Prior Period Spend,PriorPeriodSpend,"231,534",0.007352004887826813,0.7352004887826813,Raises predicted utilization
+100027,3,Current Period Spend,PeriodSpend,"236,724",0.005745560317352103,0.5745560317352103,Raises predicted utilization
+100028,1,National Office Forecast,NOForecast,"4,842,000",-0.019855038998699226,-1.9855038998699226,Lowers predicted utilization
+100028,2,Forecast Consumption %,ForecastConsumptionPct,86.2%,0.01431950657426192,1.431950657426192,Raises predicted utilization
+100028,3,Remaining Budget,RemainingBudget,"808,394",-0.011341912192855784,-1.1341912192855785,Lowers predicted utilization
+100030,1,Forecast Consumption %,ForecastConsumptionPct,69.7%,-0.03612892062144066,-3.612892062144066,Lowers predicted utilization
+100030,2,Prior Period Spend,PriorPeriodSpend,"871,461",0.02998812242180229,2.998812242180229,Raises predicted utilization
+100030,3,Current Period Spend,PeriodSpend,"852,635",0.02671389015204442,2.6713890152044417,Raises predicted utilization
+100032,1,Current Period Spend,PeriodSpend,"919,143",0.031191787196053727,3.119178719605373,Raises predicted utilization
+100032,2,Prior Period Spend,PriorPeriodSpend,"1,174,115",0.026240301218097468,2.6240301218097466,Raises predicted utilization
+100032,3,Remaining Budget,RemainingBudget,"1,456,893",-0.025308296221076002,-2.5308296221076003,Lowers predicted utilization
+100033,1,Burn Rate Index,BurnRateIndex,1.09x,0.021788998842453878,2.178899884245388,Raises predicted utilization
+100033,2,Budget Utilization,BudgetUtilization,91.0%,0.020885715017242297,2.0885715017242297,Raises predicted utilization
+100033,3,Forecast Consumption %,ForecastConsumptionPct,93.7%,0.019794238117492466,1.9794238117492466,Raises predicted utilization
+100036,1,Prior Period Spend,PriorPeriodSpend,"141,627",-0.009675855496802591,-0.9675855496802591,Lowers predicted utilization
+100036,2,Remaining Budget,RemainingBudget,"592,590",-0.008435795214017928,-0.8435795214017928,Lowers predicted utilization
+100036,3,Current Period Spend,PeriodSpend,"138,465",-0.0063829193908422855,-0.6382919390842285,Lowers predicted utilization
+100040,1,Prior Period Spend,PriorPeriodSpend,"1,050,925",0.033724195976964834,3.3724195976964833,Raises predicted utilization
+100040,2,Current Period Spend,PeriodSpend,"100,412",-0.024498640623102978,-2.4498640623102976,Lowers predicted utilization
+100040,3,Forecast Consumption %,ForecastConsumptionPct,91.9%,0.016327029790790797,1.6327029790790797,Raises predicted utilization
+100041,1,Forecast Consumption %,ForecastConsumptionPct,85.0%,0.01718473648822666,1.718473648822666,Raises predicted utilization
+100041,2,Burn Rate Index,BurnRateIndex,1.02x,0.014091248599288246,1.4091248599288246,Raises predicted utilization
+100041,3,Budget Utilization,BudgetUtilization,84.7%,0.013512450967170563,1.3512450967170564,Raises predicted utilization
+100042,1,Current Period Spend,PeriodSpend,"430,066",0.027136394306819737,2.7136394306819738,Raises predicted utilization
+100042,2,Burn Rate Index,BurnRateIndex,1.14x,0.024584032544635,2.4584032544634997,Raises predicted utilization
+100042,3,Budget Utilization,BudgetUtilization,95.1%,0.02115393863264501,2.115393863264501,Raises predicted utilization
+100047,1,Forecast Consumption %,ForecastConsumptionPct,70.9%,-0.03494103831232116,-3.4941038312321164,Lowers predicted utilization
+100047,2,Current Period Spend,PeriodSpend,"116,411",-0.01946886227194124,-1.946886227194124,Lowers predicted utilization
+100047,3,Burn Rate Index,BurnRateIndex,0.85x,-0.01848630017040444,-1.8486300170404442,Lowers predicted utilization
+100050,1,Forecast Consumption %,ForecastConsumptionPct,88.4%,0.02053681355721992,2.053681355721992,Raises predicted utilization
+100050,2,Burn Rate Index,BurnRateIndex,1.07x,0.01688646374183303,1.6886463741833029,Raises predicted utilization
+100050,3,Budget Utilization,BudgetUtilization,88.8%,0.015375365548520823,1.5375365548520823,Raises predicted utilization
+100051,1,Prior Period Spend,PriorPeriodSpend,"38,903",-0.030213090289682772,-3.021309028968277,Lowers predicted utilization
+100051,2,Current Period Spend,PeriodSpend,"57,620",-0.017730957910352285,-1.7730957910352285,Lowers predicted utilization
+100051,3,Remaining Budget,RemainingBudget,"103,308",0.013843369261781176,1.3843369261781175,Raises predicted utilization
+100053,1,Current Period Spend,PeriodSpend,"363,841",0.03343979400936867,3.343979400936867,Raises predicted utilization
+100053,2,Forecast Consumption %,ForecastConsumptionPct,82.3%,0.01933468057610624,1.9334680576106238,Raises predicted utilization
+100053,3,Remaining Budget,RemainingBudget,"547,145",-0.009381679644269336,-0.9381679644269336,Lowers predicted utilization
+100054,1,Burn Rate Index,BurnRateIndex,1.11x,0.02403171715836785,2.403171715836785,Raises predicted utilization
+100054,2,Budget Utilization,BudgetUtilization,92.3%,0.02162117041299205,2.162117041299205,Raises predicted utilization
+100054,3,Forecast Consumption %,ForecastConsumptionPct,92.4%,0.019810462982379873,1.9810462982379873,Raises predicted utilization
+100055,1,Burn Rate Index,BurnRateIndex,1.11x,0.02635398077303001,2.6353980773030012,Raises predicted utilization
+100055,2,Forecast Consumption %,ForecastConsumptionPct,92.4%,0.02142351328280995,2.142351328280995,Raises predicted utilization
+100055,3,Budget Utilization,BudgetUtilization,92.5%,0.020242045701339743,2.0242045701339744,Raises predicted utilization
+100056,1,Forecast Consumption %,ForecastConsumptionPct,83.7%,0.019896558199076778,1.9896558199076777,Raises predicted utilization
+100056,2,National Office Forecast,NOForecast,"1,668,000",0.012390694702870608,1.2390694702870608,Raises predicted utilization
+100056,3,Burn Rate Index,BurnRateIndex,1.01x,0.011627312417840076,1.1627312417840077,Raises predicted utilization
+100057,1,Burn Rate Index,BurnRateIndex,1.12x,0.02767306392156076,2.767306392156076,Raises predicted utilization
+100057,2,Budget Utilization,BudgetUtilization,93.6%,0.021736547916188242,2.1736547916188242,Raises predicted utilization
+100057,3,Forecast Consumption %,ForecastConsumptionPct,92.4%,0.021550380258731114,2.1550380258731114,Raises predicted utilization
+100062,1,Current Period Spend,PeriodSpend,"533,147",0.03278373655025835,3.2783736550258347,Raises predicted utilization
+100062,2,Burn Rate Index,BurnRateIndex,1.15x,0.029674007411855007,2.9674007411855006,Raises predicted utilization
+100062,3,Budget Utilization,BudgetUtilization,95.9%,0.023848442942911083,2.3848442942911086,Raises predicted utilization
+100069,1,Burn Rate Index,BurnRateIndex,1.18x,0.03229660322085802,3.229660322085802,Raises predicted utilization
+100069,2,Remaining Budget,RemainingBudget,"51,962",0.027936225918765132,2.793622591876513,Raises predicted utilization
+100069,3,Forecast Consumption %,ForecastConsumptionPct,97.2%,0.02722754755550326,2.722754755550326,Raises predicted utilization
+100070,1,Current Period Spend,PeriodSpend,"1,502,915",0.028965497319205797,2.8965497319205795,Raises predicted utilization
+100070,2,Prior Period Spend,PriorPeriodSpend,"1,407,037",0.028173222891597214,2.8173222891597214,Raises predicted utilization
+100070,3,Remaining Budget,RemainingBudget,"1,469,486",-0.024642907943798628,-2.464290794379863,Lowers predicted utilization
+100071,1,Current Period Spend,PeriodSpend,"352,467",0.02044847016542296,2.044847016542296,Raises predicted utilization
+100071,2,National Office Forecast,NOForecast,"6,396,000",-0.018292052306832774,-1.8292052306832773,Lowers predicted utilization
+100071,3,Forecast Consumption %,ForecastConsumptionPct,81.7%,0.01603646354931314,1.603646354931314,Raises predicted utilization
+100076,1,Prior Period Spend,PriorPeriodSpend,"513,107",0.028804268641451036,2.8804268641451034,Raises predicted utilization
+100076,2,Burn Rate Index,BurnRateIndex,1.16x,0.02778654731878182,2.778654731878182,Raises predicted utilization
+100076,3,Budget Utilization,BudgetUtilization,96.8%,0.024485996994981017,2.448599699498102,Raises predicted utilization
+100077,1,Current Period Spend,PeriodSpend,"564,784",0.036426098141890496,3.6426098141890497,Raises predicted utilization
+100077,2,Remaining Budget,RemainingBudget,"1,656,182",-0.026435221702594738,-2.6435221702594736,Lowers predicted utilization
+100077,3,Prior Period Spend,PriorPeriodSpend,"638,863",0.024346155828413023,2.4346155828413023,Raises predicted utilization
+100079,1,Prior Period Spend,PriorPeriodSpend,"75,569",-0.015452802643266908,-1.5452802643266907,Lowers predicted utilization
+100079,2,Current Period Spend,PeriodSpend,"105,505",-0.01393822789722891,-1.393822789722891,Lowers predicted utilization
+100079,3,Remaining Budget,RemainingBudget,"191,077",0.01071030278567927,1.0710302785679269,Raises predicted utilization
+100080,1,Remaining Budget,RemainingBudget,"184,609",0.017158588714719307,1.7158588714719307,Raises predicted utilization
+100080,2,Prior Period Spend,PriorPeriodSpend,"76,721",-0.01353420215705293,-1.353420215705293,Lowers predicted utilization
+100080,3,Current Period Spend,PeriodSpend,"100,455",-0.012839437373352133,-1.2839437373352132,Lowers predicted utilization
+100083,1,Burn Rate Index,BurnRateIndex,1.19x,0.03486991143506892,3.4869911435068923,Raises predicted utilization
+100083,2,Forecast Consumption %,ForecastConsumptionPct,99.0%,0.03039263198676862,3.039263198676862,Raises predicted utilization
+100083,3,Remaining Budget,RemainingBudget,"12,238",0.03011095937964299,3.011095937964299,Raises predicted utilization
+100084,1,Burn Rate Index,BurnRateIndex,1.14x,0.029991926070739732,2.999192607073973,Raises predicted utilization
+100084,2,Budget Utilization,BudgetUtilization,95.4%,0.024234746732730916,2.4234746732730916,Raises predicted utilization
+100084,3,Forecast Consumption %,ForecastConsumptionPct,93.2%,0.020784745300018802,2.07847453000188,Raises predicted utilization
+100088,1,Forecast Consumption %,ForecastConsumptionPct,63.5%,-0.0478649688535459,-4.78649688535459,Lowers predicted utilization
+100088,2,Prior Period Spend,PriorPeriodSpend,"642,400",0.039482052606836904,3.9482052606836904,Raises predicted utilization
+100088,3,Remaining Budget,RemainingBudget,"2,738,376",-0.02708629567812012,-2.708629567812012,Lowers predicted utilization
+100089,1,Forecast Consumption %,ForecastConsumptionPct,87.4%,0.02114029256308704,2.114029256308704,Raises predicted utilization
+100089,2,Burn Rate Index,BurnRateIndex,1.08x,0.015159175489581159,1.5159175489581158,Raises predicted utilization
+100089,3,Current Period Spend,PeriodSpend,"116,517",-0.013694447679398298,-1.3694447679398298,Lowers predicted utilization
+100090,1,Current Period Spend,PeriodSpend,"62,732",-0.021537925329486198,-2.1537925329486196,Lowers predicted utilization
+100090,2,Remaining Budget,RemainingBudget,"158,601",0.019452075832038528,1.9452075832038527,Raises predicted utilization
+100090,3,Forecast Consumption %,ForecastConsumptionPct,75.8%,-0.014506623034240416,-1.4506623034240416,Lowers predicted utilization
+100091,1,Current Period Spend,PeriodSpend,"73,494",-0.02236249113674271,-2.236249113674271,Lowers predicted utilization
+100091,2,Remaining Budget,RemainingBudget,"166,516",0.02032767674726337,2.032767674726337,Raises predicted utilization
+100091,3,Forecast Consumption %,ForecastConsumptionPct,75.7%,-0.020152415127891538,-2.015241512789154,Lowers predicted utilization
+100095,1,Remaining Budget,RemainingBudget,"57,339",0.030529127839964695,3.0529127839964696,Raises predicted utilization
+100095,2,Burn Rate Index,BurnRateIndex,1.09x,0.023652448473548107,2.3652448473548104,Raises predicted utilization
+100095,3,Forecast Consumption %,ForecastConsumptionPct,92.7%,0.021750094207598894,2.1750094207598893,Raises predicted utilization
+100101,1,Prior Period Spend,PriorPeriodSpend,"56,693",-0.023919968278706044,-2.3919968278706043,Lowers predicted utilization
+100101,2,Forecast Consumption %,ForecastConsumptionPct,82.7%,0.019770094655178233,1.9770094655178232,Raises predicted utilization
+100101,3,Remaining Budget,RemainingBudget,"170,432",0.010968506336229087,1.0968506336229087,Raises predicted utilization
+100102,1,Current Period Spend,PeriodSpend,"94,427",-0.01639254615960369,-1.639254615960369,Lowers predicted utilization
+100102,2,Remaining Budget,RemainingBudget,"809,705",-0.014551918122865885,-1.4551918122865886,Lowers predicted utilization
+100102,3,National Office Forecast,NOForecast,"4,160,000",-0.011274689481060413,-1.1274689481060414,Lowers predicted utilization
+100104,1,Remaining Budget,RemainingBudget,"72,423",0.03387394850250966,3.387394850250966,Raises predicted utilization
+100104,2,Forecast Consumption %,ForecastConsumptionPct,89.7%,0.021895044046940895,2.1895044046940892,Raises predicted utilization
+100104,3,Prior Period Spend,PriorPeriodSpend,"58,455",-0.01713016685748994,-1.713016685748994,Lowers predicted utilization
+100105,1,Prior Period Spend,PriorPeriodSpend,"53,908",-0.029229774872664253,-2.9229774872664254,Lowers predicted utilization
+100105,2,Forecast Consumption %,ForecastConsumptionPct,81.5%,0.020470088378762883,2.0470088378762883,Raises predicted utilization
+100105,3,Current Period Spend,PeriodSpend,"55,853",-0.01661772880496839,-1.6617728804968388,Lowers predicted utilization
+100106,1,Forecast Consumption %,ForecastConsumptionPct,82.4%,0.016093801359291008,1.609380135929101,Raises predicted utilization
+100106,2,National Office Forecast,NOForecast,"1,927,000",0.012867723946202742,1.2867723946202743,Raises predicted utilization
+100106,3,Spend Change %,SpendChangePct,-7.7%,-0.011409887761926276,-1.1409887761926276,Lowers predicted utilization
+100107,1,Forecast Consumption %,ForecastConsumptionPct,83.5%,0.018259110637080942,1.8259110637080942,Raises predicted utilization
+100107,2,Current Period Spend,PeriodSpend,"108,885",-0.01184869430048354,-1.184869430048354,Lowers predicted utilization
+100107,3,Burn Rate Index,BurnRateIndex,1.01x,0.01129496629930084,1.129496629930084,Raises predicted utilization
+100110,1,Prior Period Spend,PriorPeriodSpend,"540,891",0.03579283927208821,3.5792839272088215,Raises predicted utilization
+100110,2,Current Period Spend,PeriodSpend,"571,081",0.0346096123027675,3.4609612302767503,Raises predicted utilization
+100110,3,Forecast Consumption %,ForecastConsumptionPct,72.4%,-0.029144999782767824,-2.9144999782767824,Lowers predicted utilization
+100112,1,Forecast Consumption %,ForecastConsumptionPct,62.7%,-0.05877079173310524,-5.877079173310524,Lowers predicted utilization
+100112,2,Current Period Spend,PeriodSpend,"74,902",-0.028234774007446065,-2.8234774007446064,Lowers predicted utilization
+100112,3,Burn Rate Index,BurnRateIndex,0.75x,-0.022674146517132874,-2.2674146517132874,Lowers predicted utilization
+100113,1,Prior Period Spend,PriorPeriodSpend,"40,582",-0.03624638732477626,-3.624638732477626,Lowers predicted utilization
+100113,2,Current Period Spend,PeriodSpend,"31,741",-0.022427771577788136,-2.2427771577788134,Lowers predicted utilization
+100113,3,Forecast Consumption %,ForecastConsumptionPct,88.5%,0.01915991452606411,1.915991452606411,Raises predicted utilization
+100114,1,Current Period Spend,PeriodSpend,"553,331",0.032968003735526975,3.2968003735526974,Raises predicted utilization
+100114,2,Prior Period Spend,PriorPeriodSpend,"576,327",0.018293797006267234,1.8293797006267234,Raises predicted utilization
+100114,3,Forecast Consumption %,ForecastConsumptionPct,89.2%,0.016219709289313673,1.6219709289313673,Raises predicted utilization
+100116,1,Prior Period Spend,PriorPeriodSpend,"112,682",-0.014247646883761523,-1.4247646883761522,Lowers predicted utilization
+100116,2,Spend Change %,SpendChangePct,23.7%,0.007262034681881036,0.7262034681881036,Raises predicted utilization
+100116,3,National Office Forecast,NOForecast,"1,650,000",0.006341275014354868,0.6341275014354868,Raises predicted utilization
+100118,1,Remaining Budget,RemainingBudget,"724,790",-0.012734887863566649,-1.2734887863566648,Lowers predicted utilization
+100118,2,Budget Utilization,BudgetUtilization,76.7%,-0.00648157128290421,-0.6481571282904209,Lowers predicted utilization
+100118,3,Spend Change %,SpendChangePct,6.0%,0.006242194533109732,0.6242194533109732,Raises predicted utilization
+100121,1,Burn Rate Index,BurnRateIndex,1.16x,0.0337901251904172,3.37901251904172,Raises predicted utilization
+100121,2,Forecast Consumption %,ForecastConsumptionPct,97.4%,0.02798149941087793,2.798149941087793,Raises predicted utilization
+100121,3,Remaining Budget,RemainingBudget,"60,727",0.026554563138731276,2.6554563138731275,Raises predicted utilization
+100122,1,Forecast Consumption %,ForecastConsumptionPct,72.1%,-0.03148469618058728,-3.148469618058728,Lowers predicted utilization
+100122,2,Burn Rate Index,BurnRateIndex,0.85x,-0.016033072112932183,-1.6033072112932183,Lowers predicted utilization
+100122,3,Budget Utilization,BudgetUtilization,70.6%,-0.016021181133165623,-1.6021181133165623,Lowers predicted utilization
+100123,1,Burn Rate Index,BurnRateIndex,1.20x,0.028764314569187863,2.876431456918786,Raises predicted utilization
+100123,2,Current Period Spend,PeriodSpend,"651,895",0.026227574618178456,2.6227574618178457,Raises predicted utilization
+100123,3,Budget Utilization,BudgetUtilization,100.0%,0.02459416580445312,2.459416580445312,Raises predicted utilization
+100126,1,Prior Period Spend,PriorPeriodSpend,"130,013",-0.00834436323440764,-0.8344363234407639,Lowers predicted utilization
+100126,2,Budget Utilization,BudgetUtilization,80.0%,-0.008146433067038676,-0.8146433067038676,Lowers predicted utilization
+100126,3,Spend Change %,SpendChangePct,16.0%,0.006242500452940307,0.6242500452940306,Raises predicted utilization
+100129,1,Forecast Consumption %,ForecastConsumptionPct,82.1%,0.02145900931038084,2.145900931038084,Raises predicted utilization
+100129,2,Remaining Budget,RemainingBudget,"182,101",0.01715514763717645,1.7155147637176449,Raises predicted utilization
+100129,3,Current Period Spend,PeriodSpend,"87,095",-0.01708948596102927,-1.7089485961029272,Lowers predicted utilization
+100130,1,Forecast Consumption %,ForecastConsumptionPct,68.8%,-0.04839100444773497,-4.839100444773496,Lowers predicted utilization
+100130,2,Current Period Spend,PeriodSpend,"95,354",-0.023131959176796658,-2.313195917679666,Lowers predicted utilization
+100130,3,Burn Rate Index,BurnRateIndex,0.83x,-0.02296123734745462,-2.296123734745462,Lowers predicted utilization
+100132,1,Current Period Spend,PeriodSpend,"102,263",-0.026826071232193858,-2.6826071232193858,Lowers predicted utilization
+100132,2,Forecast Consumption %,ForecastConsumptionPct,74.6%,-0.01660737973343136,-1.660737973343136,Lowers predicted utilization
+100132,3,Prior Period Spend,PriorPeriodSpend,"113,364",-0.011977127082244682,-1.1977127082244683,Lowers predicted utilization
+100135,1,Forecast Consumption %,ForecastConsumptionPct,84.9%,0.019906755270207938,1.9906755270207936,Raises predicted utilization
+100135,2,Burn Rate Index,BurnRateIndex,1.02x,0.013272584592878795,1.3272584592878796,Raises predicted utilization
+100135,3,Budget Utilization,BudgetUtilization,85.4%,0.01320478916234262,1.320478916234262,Raises predicted utilization
+100136,1,Forecast Consumption %,ForecastConsumptionPct,82.3%,0.019217363813117064,1.9217363813117065,Raises predicted utilization
+100136,2,Prior Period Spend,PriorPeriodSpend,"122,713",-0.010946860961937576,-1.0946860961937577,Lowers predicted utilization
+100136,3,National Office Forecast,NOForecast,"1,534,000",0.00690659766500613,0.690659766500613,Raises predicted utilization
+100139,1,Forecast Consumption %,ForecastConsumptionPct,90.5%,0.021872687606171875,2.1872687606171874,Raises predicted utilization
+100139,2,Current Period Spend,PeriodSpend,"70,974",-0.019052519488520922,-1.9052519488520923,Lowers predicted utilization
+100139,3,Burn Rate Index,BurnRateIndex,1.09x,0.017154331778135155,1.7154331778135155,Raises predicted utilization
+100144,1,Forecast Consumption %,ForecastConsumptionPct,90.2%,0.02080712468612895,2.080712468612895,Raises predicted utilization
+100144,2,Burn Rate Index,BurnRateIndex,1.07x,0.014499787158752516,1.4499787158752517,Raises predicted utilization
+100144,3,Budget Utilization,BudgetUtilization,89.3%,0.014002467482370343,1.4002467482370342,Raises predicted utilization
+100145,1,Prior Period Spend,PriorPeriodSpend,"89,482",-0.011013500685117208,-1.1013500685117208,Lowers predicted utilization
+100145,2,Budget Revision %,BudgetRevisionPct,11.0%,0.010421602220771731,1.042160222077173,Raises predicted utilization
+100145,3,Budget Utilization,BudgetUtilization,82.2%,-0.0069929071307412785,-0.6992907130741278,Lowers predicted utilization
+100152,1,Forecast Consumption %,ForecastConsumptionPct,84.2%,0.019735380311765555,1.9735380311765556,Raises predicted utilization
+100152,2,Remaining Budget,RemainingBudget,"184,627",0.01693374487308197,1.6933744873081968,Raises predicted utilization
+100152,3,Burn Rate Index,BurnRateIndex,1.01x,0.012223407974253081,1.2223407974253082,Raises predicted utilization
+100153,1,Current Period Spend,PeriodSpend,"89,203",-0.027385421764834522,-2.738542176483452,Lowers predicted utilization
+100153,2,Prior Period Spend,PriorPeriodSpend,"110,468",-0.01586551956512005,-1.586551956512005,Lowers predicted utilization
+100153,3,Spend Change %,SpendChangePct,-19.2%,-0.012034082775494519,-1.203408277549452,Lowers predicted utilization
+100156,1,Forecast Consumption %,ForecastConsumptionPct,86.8%,0.020920671194189007,2.0920671194189007,Raises predicted utilization
+100156,2,Remaining Budget,RemainingBudget,"143,177",0.018119234359614683,1.8119234359614684,Raises predicted utilization
+100156,3,Burn Rate Index,BurnRateIndex,1.05x,0.015216480628754716,1.5216480628754716,Raises predicted utilization
+100161,1,Forecast Consumption %,ForecastConsumptionPct,82.0%,0.01773334406869796,1.7733344068697958,Raises predicted utilization
+100161,2,Spend Change %,SpendChangePct,-13.6%,-0.01355870516529022,-1.355870516529022,Lowers predicted utilization
+100161,3,National Office Forecast,NOForecast,"1,758,000",0.010980389895705994,1.0980389895705993,Raises predicted utilization
+100162,1,Current Period Spend,PeriodSpend,"318,783",0.020468672943551713,2.046867294355171,Raises predicted utilization
+100162,2,Prior Period Spend,PriorPeriodSpend,"297,662",0.007872733085217886,0.7872733085217887,Raises predicted utilization
+100162,3,Remaining Budget,RemainingBudget,"641,964",-0.007735839205555395,-0.7735839205555395,Lowers predicted utilization
+100164,1,Remaining Budget,RemainingBudget,"76,888",0.021683635432110594,2.1683635432110595,Raises predicted utilization
+100164,2,Forecast Consumption %,ForecastConsumptionPct,88.6%,0.020283062916605622,2.028306291660562,Raises predicted utilization
+100164,3,Burn Rate Index,BurnRateIndex,1.07x,0.01575907901928495,1.5759079019284952,Raises predicted utilization
+100168,1,Forecast Consumption %,ForecastConsumptionPct,87.6%,0.020078430443062765,2.0078430443062767,Raises predicted utilization
+100168,2,Budget Utilization,BudgetUtilization,87.1%,0.016427788202052648,1.6427788202052647,Raises predicted utilization
+100168,3,Burn Rate Index,BurnRateIndex,1.05x,0.0161190019049228,1.61190019049228,Raises predicted utilization
+100169,1,Forecast Consumption %,ForecastConsumptionPct,69.4%,-0.043258910094734,-4.3258910094734,Lowers predicted utilization
+100169,2,Prior Period Spend,PriorPeriodSpend,"38,263",-0.037344423966969936,-3.7344423966969935,Lowers predicted utilization
+100169,3,Current Period Spend,PeriodSpend,"73,035",-0.021011136936083218,-2.1011136936083217,Lowers predicted utilization
+100170,1,Current Period Spend,PeriodSpend,"115,549",-0.020268402283841056,-2.026840228384106,Lowers predicted utilization
+100170,2,Forecast Consumption %,ForecastConsumptionPct,73.6%,-0.018946508846622512,-1.8946508846622512,Lowers predicted utilization
+100170,3,Burn Rate Index,BurnRateIndex,0.88x,-0.01601041887167632,-1.601041887167632,Lowers predicted utilization
+100172,1,Current Period Spend,PeriodSpend,"97,670",-0.021588936938588557,-2.1588936938588557,Lowers predicted utilization
+100172,2,Forecast Consumption %,ForecastConsumptionPct,84.4%,0.017680078146312755,1.7680078146312757,Raises predicted utilization
+100172,3,Prior Period Spend,PriorPeriodSpend,"102,296",-0.01463801308634837,-1.463801308634837,Lowers predicted utilization
+100174,1,Forecast Consumption %,ForecastConsumptionPct,73.4%,-0.030331181403709485,-3.0331181403709486,Lowers predicted utilization
+100174,2,Current Period Spend,PeriodSpend,"94,952",-0.0282813685193497,-2.82813685193497,Lowers predicted utilization
+100174,3,Prior Period Spend,PriorPeriodSpend,"95,028",-0.01786031288149867,-1.786031288149867,Lowers predicted utilization
+100179,1,Current Period Spend,PeriodSpend,"75,874",-0.02240806469738351,-2.240806469738351,Lowers predicted utilization
+100179,2,Remaining Budget,RemainingBudget,"166,219",0.01981512455750789,1.981512455750789,Raises predicted utilization
+100179,3,Prior Period Spend,PriorPeriodSpend,"71,403",-0.012344527163082725,-1.2344527163082726,Lowers predicted utilization
+100181,1,Prior Period Spend,PriorPeriodSpend,"92,280",-0.014727615956250424,-1.4727615956250424,Lowers predicted utilization
+100181,2,National Office Forecast,NOForecast,"1,335,000",0.00850894841566302,0.850894841566302,Raises predicted utilization
+100181,3,Spend Change %,SpendChangePct,52.0%,0.007310480226880755,0.7310480226880754,Raises predicted utilization
+100183,1,Forecast Consumption %,ForecastConsumptionPct,75.6%,-0.016606762107417183,-1.6606762107417183,Lowers predicted utilization
+100183,2,Remaining Budget,RemainingBudget,"730,658",-0.013597683595360803,-1.3597683595360803,Lowers predicted utilization
+100183,3,Budget Utilization,BudgetUtilization,76.1%,-0.007072118605472419,-0.7072118605472419,Lowers predicted utilization
+100186,1,Forecast Consumption %,ForecastConsumptionPct,85.3%,0.019061203600711046,1.9061203600711045,Raises predicted utilization
+100186,2,Remaining Budget,RemainingBudget,"161,033",0.01773230534030999,1.7732305340309988,Raises predicted utilization
+100186,3,Burn Rate Index,BurnRateIndex,1.03x,0.013589752796330014,1.3589752796330015,Raises predicted utilization
+100187,1,Burn Rate Index,BurnRateIndex,1.10x,0.024800857441998635,2.4800857441998634,Raises predicted utilization
+100187,2,Forecast Consumption %,ForecastConsumptionPct,92.4%,0.021349901723066743,2.1349901723066744,Raises predicted utilization
+100187,3,Remaining Budget,RemainingBudget,"88,515",0.02081006848137294,2.081006848137294,Raises predicted utilization
+100188,1,Forecast Consumption %,ForecastConsumptionPct,82.9%,0.019531883071962526,1.9531883071962526,Raises predicted utilization
+100188,2,National Office Forecast,NOForecast,"1,783,000",0.01302960959044033,1.302960959044033,Raises predicted utilization
+100188,3,Spend Change %,SpendChangePct,5.5%,0.008171494034158242,0.8171494034158242,Raises predicted utilization
+100190,1,Forecast Consumption %,ForecastConsumptionPct,71.5%,-0.041931654107982365,-4.193165410798237,Lowers predicted utilization
+100190,2,Burn Rate Index,BurnRateIndex,0.85x,-0.017210581525778965,-1.7210581525778965,Lowers predicted utilization
+100190,3,Budget Utilization,BudgetUtilization,71.2%,-0.013743791408268653,-1.3743791408268653,Lowers predicted utilization
+100191,1,Current Period Spend,PeriodSpend,"123,340",-0.020171569029011047,-2.017156902901105,Lowers predicted utilization
+100191,2,Forecast Consumption %,ForecastConsumptionPct,75.7%,-0.016025841708333557,-1.6025841708333557,Lowers predicted utilization
+100191,3,National Office Forecast,NOForecast,"1,708,000",0.011109279737656545,1.1109279737656546,Raises predicted utilization
+100192,1,Forecast Consumption %,ForecastConsumptionPct,72.6%,-0.035735798797001575,-3.5735798797001577,Lowers predicted utilization
+100192,2,Current Period Spend,PeriodSpend,"118,888",-0.01829215675229638,-1.8292156752296378,Lowers predicted utilization
+100192,3,Burn Rate Index,BurnRateIndex,0.87x,-0.016539770371442344,-1.6539770371442344,Lowers predicted utilization
+100201,1,Current Period Spend,PeriodSpend,"92,184",-0.02376625608919236,-2.376625608919236,Lowers predicted utilization
+100201,2,Forecast Consumption %,ForecastConsumptionPct,83.1%,0.014888331114749433,1.4888331114749433,Raises predicted utilization
+100201,3,Spend Change %,SpendChangePct,-26.6%,-0.01160139136832021,-1.160139136832021,Lowers predicted utilization
+100204,1,Forecast Consumption %,ForecastConsumptionPct,85.1%,0.01881907163852599,1.8819071638525988,Raises predicted utilization
+100204,2,Remaining Budget,RemainingBudget,"132,672",0.017944960529531956,1.7944960529531957,Raises predicted utilization
+100204,3,Current Period Spend,PeriodSpend,"77,258",-0.01661742080110946,-1.6617420801109462,Lowers predicted utilization
+100205,1,Current Period Spend,PeriodSpend,"566,459",0.04337090973537343,4.337090973537343,Raises predicted utilization
+100205,2,Remaining Budget,RemainingBudget,"1,347,198",-0.021580560856781852,-2.158056085678185,Lowers predicted utilization
+100205,3,Prior Period Spend,PriorPeriodSpend,"483,927",0.02097160148630867,2.097160148630867,Raises predicted utilization
+100207,1,Forecast Consumption %,ForecastConsumptionPct,81.9%,0.019227408657377192,1.9227408657377192,Raises predicted utilization
+100207,2,National Office Forecast,NOForecast,"1,573,000",0.010690933221344939,1.0690933221344938,Raises predicted utilization
+100207,3,Budget Utilization,BudgetUtilization,82.2%,-0.009128215997426577,-0.9128215997426578,Lowers predicted utilization
+100208,1,Remaining Budget,RemainingBudget,"143,836",0.019721548432838895,1.9721548432838896,Raises predicted utilization
+100208,2,Current Period Spend,PeriodSpend,"90,569",-0.015692320256832707,-1.5692320256832708,Lowers predicted utilization
+100208,3,Prior Period Spend,PriorPeriodSpend,"73,287",-0.01245141184014716,-1.245141184014716,Lowers predicted utilization
+100210,1,Current Period Spend,PeriodSpend,"98,152",-0.02252935262656188,-2.2529352626561883,Lowers predicted utilization
+100210,2,Prior Period Spend,PriorPeriodSpend,"93,548",-0.014484601340439262,-1.4484601340439263,Lowers predicted utilization
+100210,3,National Office Forecast,NOForecast,"1,278,000",0.007304803190205878,0.7304803190205879,Raises predicted utilization
+100212,1,Forecast Consumption %,ForecastConsumptionPct,84.8%,0.019338138386718155,1.9338138386718156,Raises predicted utilization
+100212,2,Remaining Budget,RemainingBudget,"164,666",0.017896163061865884,1.7896163061865884,Raises predicted utilization
+100212,3,Current Period Spend,PeriodSpend,"92,713",-0.013277260533070974,-1.3277260533070974,Lowers predicted utilization
+100213,1,Forecast Consumption %,ForecastConsumptionPct,69.8%,-0.04326258813596897,-4.326258813596897,Lowers predicted utilization
+100213,2,Burn Rate Index,BurnRateIndex,0.83x,-0.02034789789837709,-2.034789789837709,Lowers predicted utilization
+100213,3,Budget Utilization,BudgetUtilization,69.5%,-0.01773898117076325,-1.773898117076325,Lowers predicted utilization
+100214,1,Forecast Consumption %,ForecastConsumptionPct,67.1%,-0.050089577273349194,-5.008957727334919,Lowers predicted utilization
+100214,2,Current Period Spend,PeriodSpend,"86,065",-0.027250824919749308,-2.7250824919749306,Lowers predicted utilization
+100214,3,Burn Rate Index,BurnRateIndex,0.80x,-0.02253355554950943,-2.253355554950943,Lowers predicted utilization
+100215,1,Burn Rate Index,BurnRateIndex,0.88x,-0.016910939636468638,-1.6910939636468638,Lowers predicted utilization
+100215,2,Forecast Consumption %,ForecastConsumptionPct,74.0%,-0.015447420555530039,-1.5447420555530038,Lowers predicted utilization
+100215,3,National Office Forecast,NOForecast,"1,952,000",0.014113685629118503,1.4113685629118502,Raises predicted utilization
+100216,1,Forecast Consumption %,ForecastConsumptionPct,61.9%,-0.059055288567933795,-5.90552885679338,Lowers predicted utilization
+100216,2,Current Period Spend,PeriodSpend,"94,069",-0.024834330975640737,-2.4834330975640735,Lowers predicted utilization
+100216,3,Burn Rate Index,BurnRateIndex,0.75x,-0.02273055446962885,-2.2730554469628848,Lowers predicted utilization
+100217,1,Forecast Consumption %,ForecastConsumptionPct,82.1%,0.01867394232365548,1.867394232365548,Raises predicted utilization
+100217,2,Remaining Budget,RemainingBudget,"180,039",0.016704750847124947,1.6704750847124947,Raises predicted utilization
+100217,3,Current Period Spend,PeriodSpend,"82,888",-0.016072670332751032,-1.6072670332751033,Lowers predicted utilization
+100220,1,Current Period Spend,PeriodSpend,"105,660",-0.026007263959871508,-2.600726395987151,Lowers predicted utilization
+100220,2,Forecast Consumption %,ForecastConsumptionPct,73.9%,-0.020631831780206073,-2.063183178020607,Lowers predicted utilization
+100220,3,Burn Rate Index,BurnRateIndex,0.88x,-0.01672136201360995,-1.672136201360995,Lowers predicted utilization
+100221,1,Forecast Consumption %,ForecastConsumptionPct,81.9%,0.02136873296750301,2.136873296750301,Raises predicted utilization
+100221,2,Prior Period Spend,PriorPeriodSpend,"81,071",-0.01434909711842008,-1.434909711842008,Lowers predicted utilization
+100221,3,Remaining Budget,RemainingBudget,"214,434",0.00986832365421849,0.986832365421849,Raises predicted utilization
+100222,1,Forecast Consumption %,ForecastConsumptionPct,81.7%,0.019455130865688248,1.9455130865688248,Raises predicted utilization
+100222,2,National Office Forecast,NOForecast,"1,636,000",0.012476547573704762,1.2476547573704762,Raises predicted utilization
+100222,3,Budget Utilization,BudgetUtilization,81.7%,-0.009125409770496185,-0.9125409770496186,Lowers predicted utilization
+100224,1,Prior Period Spend,PriorPeriodSpend,"40,579",-0.030902747252818056,-3.0902747252818057,Lowers predicted utilization
+100224,2,Current Period Spend,PeriodSpend,"40,830",-0.020010025302604192,-2.0010025302604193,Lowers predicted utilization
+100224,3,Forecast Consumption %,ForecastConsumptionPct,85.4%,0.01914617272833359,1.914617272833359,Raises predicted utilization
+100225,1,Forecast Consumption %,ForecastConsumptionPct,70.6%,-0.04169912792780901,-4.169912792780901,Lowers predicted utilization
+100225,2,Current Period Spend,PeriodSpend,"99,166",-0.024557074899995396,-2.4557074899995395,Lowers predicted utilization
+100225,3,Burn Rate Index,BurnRateIndex,0.84x,-0.017150721812354445,-1.7150721812354446,Lowers predicted utilization
+100228,1,Forecast Consumption %,ForecastConsumptionPct,68.2%,-0.04401498140605027,-4.401498140605027,Lowers predicted utilization
+100228,2,Prior Period Spend,PriorPeriodSpend,"582,726",0.03835003443214189,3.835003443214189,Raises predicted utilization
+100228,3,Current Period Spend,PeriodSpend,"634,199",0.028799698109008457,2.8799698109008456,Raises predicted utilization
+100229,1,Current Period Spend,PeriodSpend,"96,086",-0.022458061735828504,-2.2458061735828503,Lowers predicted utilization
+100229,2,Prior Period Spend,PriorPeriodSpend,"106,485",-0.01407917399284619,-1.407917399284619,Lowers predicted utilization
+100229,3,Spend Change %,SpendChangePct,-9.8%,-0.009505136920142229,-0.9505136920142229,Lowers predicted utilization
+100232,1,Current Period Spend,PeriodSpend,"82,988",-0.018403317457506528,-1.8403317457506527,Lowers predicted utilization
+100232,2,Forecast Consumption %,ForecastConsumptionPct,85.8%,0.01824985923082956,1.8249859230829562,Raises predicted utilization
+100232,3,Burn Rate Index,BurnRateIndex,1.03x,0.013185991468582736,1.3185991468582736,Raises predicted utilization
+100235,1,Current Period Spend,PeriodSpend,"656,464",0.03792899111802958,3.7928991118029582,Raises predicted utilization
+100235,2,Prior Period Spend,PriorPeriodSpend,"682,558",0.03239665992084565,3.239665992084565,Raises predicted utilization
+100235,3,Burn Rate Index,BurnRateIndex,0.90x,-0.0157032240036799,-1.5703224003679899,Lowers predicted utilization
+100242,1,Forecast Consumption %,ForecastConsumptionPct,88.6%,0.020169817174853052,2.0169817174853053,Raises predicted utilization
+100242,2,Remaining Budget,RemainingBudget,"90,403",0.018494969489432134,1.8494969489432134,Raises predicted utilization
+100242,3,Current Period Spend,PeriodSpend,"61,760",-0.01733552857947564,-1.733552857947564,Lowers predicted utilization
+100244,1,Forecast Consumption %,ForecastConsumptionPct,89.8%,0.021286953599530572,2.128695359953057,Raises predicted utilization
+100244,2,Remaining Budget,RemainingBudget,"137,425",0.01775106638936072,1.7751066389360721,Raises predicted utilization
+100244,3,Burn Rate Index,BurnRateIndex,1.07x,0.014613189734369121,1.461318973436912,Raises predicted utilization
+100246,1,Forecast Consumption %,ForecastConsumptionPct,72.1%,-0.028693588485471936,-2.8693588485471935,Lowers predicted utilization
+100246,2,Burn Rate Index,BurnRateIndex,0.87x,-0.017966946007184577,-1.7966946007184577,Lowers predicted utilization
+100246,3,Budget Utilization,BudgetUtilization,72.5%,-0.01277089523864402,-1.277089523864402,Lowers predicted utilization
+100248,1,Forecast Consumption %,ForecastConsumptionPct,86.6%,0.020410594250931027,2.0410594250931027,Raises predicted utilization
+100248,2,Burn Rate Index,BurnRateIndex,1.03x,0.012858754089031964,1.2858754089031965,Raises predicted utilization
+100248,3,Budget Utilization,BudgetUtilization,86.0%,0.01230519975832058,1.230519975832058,Raises predicted utilization
+100249,1,Forecast Consumption %,ForecastConsumptionPct,84.4%,0.018678749528877752,1.8678749528877752,Raises predicted utilization
+100249,2,Burn Rate Index,BurnRateIndex,1.02x,0.013428288910429662,1.3428288910429662,Raises predicted utilization
+100249,3,Budget Utilization,BudgetUtilization,84.6%,0.012513653691269833,1.2513653691269833,Raises predicted utilization
+100250,1,Prior Period Spend,PriorPeriodSpend,"38,293",-0.04073063388713641,-4.073063388713641,Lowers predicted utilization
+100250,2,Current Period Spend,PeriodSpend,"29,684",-0.02611582261905818,-2.611582261905818,Lowers predicted utilization
+100250,3,Spend Change %,SpendChangePct,-22.5%,-0.012208244019736927,-1.2208244019736927,Lowers predicted utilization
+100251,1,Forecast Consumption %,ForecastConsumptionPct,81.5%,0.02065008901174756,2.0650089011747563,Raises predicted utilization
+100251,2,Remaining Budget,RemainingBudget,"179,866",0.014881908371822537,1.4881908371822536,Raises predicted utilization
+100251,3,National Office Forecast,NOForecast,"908,000",0.00911341265144757,0.9113412651447571,Raises predicted utilization
+100261,1,Prior Period Spend,PriorPeriodSpend,"515,379",0.029559798029978598,2.95597980299786,Raises predicted utilization
+100261,2,Forecast Consumption %,ForecastConsumptionPct,89.1%,0.01658203598614412,1.658203598614412,Raises predicted utilization
+100261,3,Burn Rate Index,BurnRateIndex,1.06x,0.01572789452410597,1.572789452410597,Raises predicted utilization
+100262,1,Prior Period Spend,PriorPeriodSpend,"31,420",-0.03130910194075806,-3.130910194075806,Lowers predicted utilization
+100262,2,Current Period Spend,PeriodSpend,"89,485",-0.025725293885767445,-2.5725293885767444,Lowers predicted utilization
+100262,3,Remaining Budget,RemainingBudget,"418,762",-0.010480082856510215,-1.0480082856510216,Lowers predicted utilization
+100263,1,Burn Rate Index,BurnRateIndex,1.10x,0.02389734276353651,2.389734276353651,Raises predicted utilization
+100263,2,Budget Utilization,BudgetUtilization,91.5%,0.0216754558974114,2.16754558974114,Raises predicted utilization
+100263,3,Forecast Consumption %,ForecastConsumptionPct,90.6%,0.019561705823187968,1.9561705823187967,Raises predicted utilization
+100264,1,Forecast Consumption %,ForecastConsumptionPct,72.0%,-0.032999722021146004,-3.2999722021146005,Lowers predicted utilization
+100264,2,Current Period Spend,PeriodSpend,"74,726",-0.029777018973920787,-2.9777018973920786,Lowers predicted utilization
+100264,3,Prior Period Spend,PriorPeriodSpend,"73,578",-0.01850461248537568,-1.850461248537568,Lowers predicted utilization
+100265,1,Current Period Spend,PeriodSpend,"389,373",0.024533575478691172,2.453357547869117,Raises predicted utilization
+100265,2,Forecast Consumption %,ForecastConsumptionPct,73.4%,-0.02362988063280472,-2.362988063280472,Lowers predicted utilization
+100265,3,Prior Period Spend,PriorPeriodSpend,"402,761",0.022523456788486794,2.2523456788486795,Raises predicted utilization
+100267,1,National Office Forecast,NOForecast,"4,179,000",-0.017664189059073757,-1.7664189059073756,Lowers predicted utilization
+100267,2,Forecast Consumption %,ForecastConsumptionPct,86.2%,0.01740303895477956,1.740303895477956,Raises predicted utilization
+100267,3,Burn Rate Index,BurnRateIndex,1.02x,0.015172392188359014,1.5172392188359014,Raises predicted utilization
+100271,1,National Office Forecast,NOForecast,"1,924,000",0.015094942983641859,1.509494298364186,Raises predicted utilization
+100271,2,Prior Period Spend,PriorPeriodSpend,"197,126",0.011541017173395705,1.1541017173395705,Raises predicted utilization
+100271,3,Budget Utilization,BudgetUtilization,79.7%,-0.006334457331282048,-0.6334457331282047,Lowers predicted utilization
+100274,1,Forecast Consumption %,ForecastConsumptionPct,83.6%,0.016617280668129522,1.6617280668129522,Raises predicted utilization
+100274,2,Spend Change %,SpendChangePct,-13.8%,-0.011686677621865373,-1.1686677621865373,Lowers predicted utilization
+100274,3,Burn Rate Index,BurnRateIndex,1.01x,0.011197133906261295,1.1197133906261294,Raises predicted utilization
+100277,1,Forecast Consumption %,ForecastConsumptionPct,82.6%,0.016298389593318037,1.6298389593318037,Raises predicted utilization
+100277,2,Current Period Spend,PeriodSpend,"101,474",-0.012813064956549668,-1.281306495654967,Lowers predicted utilization
+100277,3,Prior Period Spend,PriorPeriodSpend,"111,658",-0.011272902137798696,-1.1272902137798695,Lowers predicted utilization
+100278,1,Burn Rate Index,BurnRateIndex,1.10x,0.023885554127500794,2.3885554127500797,Raises predicted utilization
+100278,2,Budget Utilization,BudgetUtilization,91.6%,0.02102084095427523,2.1020840954275233,Raises predicted utilization
+100278,3,Forecast Consumption %,ForecastConsumptionPct,90.9%,0.020298533446535604,2.0298533446535605,Raises predicted utilization
+100279,1,Prior Period Spend,PriorPeriodSpend,"68,705",-0.013866024532642494,-1.3866024532642494,Lowers predicted utilization
+100279,2,Current Period Spend,PeriodSpend,"123,294",-0.008704181212965897,-0.8704181212965897,Lowers predicted utilization
+100279,3,Remaining Budget,RemainingBudget,"221,013",0.008542371321105082,0.8542371321105082,Raises predicted utilization
+100280,1,Forecast Consumption %,ForecastConsumptionPct,83.0%,0.017197045915618995,1.7197045915618996,Raises predicted utilization
+100280,2,Burn Rate Index,BurnRateIndex,1.00x,0.010875668151329728,1.0875668151329727,Raises predicted utilization
+100280,3,Budget Utilization,BudgetUtilization,83.5%,0.009380382397941344,0.9380382397941345,Raises predicted utilization
+100281,1,Forecast Consumption %,ForecastConsumptionPct,89.0%,0.02177094859420153,2.177094859420153,Raises predicted utilization
+100281,2,Remaining Budget,RemainingBudget,"165,025",0.018668879199561908,1.8668879199561907,Raises predicted utilization
+100281,3,Burn Rate Index,BurnRateIndex,1.07x,0.015443183560200972,1.5443183560200973,Raises predicted utilization
+100282,1,Forecast Consumption %,ForecastConsumptionPct,89.7%,0.019953547933903425,1.9953547933903426,Raises predicted utilization
+100282,2,Burn Rate Index,BurnRateIndex,1.08x,0.016344158524711303,1.6344158524711303,Raises predicted utilization
+100282,3,Budget Utilization,BudgetUtilization,89.8%,0.016300303484715693,1.6300303484715692,Raises predicted utilization
+100285,1,Forecast Consumption %,ForecastConsumptionPct,69.2%,-0.05416562422247249,-5.416562422247249,Lowers predicted utilization
+100285,2,Current Period Spend,PeriodSpend,"607,170",0.02948419824660485,2.948419824660485,Raises predicted utilization
+100285,3,Burn Rate Index,BurnRateIndex,0.82x,-0.024317742458416045,-2.4317742458416043,Lowers predicted utilization
+100287,1,National Office Forecast,NOForecast,"4,460,000",-0.02037156091982897,-2.037156091982897,Lowers predicted utilization
+100287,2,Remaining Budget,RemainingBudget,"964,795",-0.011475959279625475,-1.1475959279625474,Lowers predicted utilization
+100287,3,Budget Utilization,BudgetUtilization,78.6%,-0.00922624534871644,-0.9226245348716441,Lowers predicted utilization
+100288,1,Burn Rate Index,BurnRateIndex,1.13x,0.02503173346592049,2.503173346592049,Raises predicted utilization
+100288,2,Budget Utilization,BudgetUtilization,93.8%,0.021556264251907497,2.1556264251907495,Raises predicted utilization
+100288,3,Forecast Consumption %,ForecastConsumptionPct,93.8%,0.01989501545547968,1.989501545547968,Raises predicted utilization
+100289,1,Burn Rate Index,BurnRateIndex,1.12x,0.02697937678452022,2.6979376784520217,Raises predicted utilization
+100289,2,Budget Utilization,BudgetUtilization,93.7%,0.02155847536711101,2.155847536711101,Raises predicted utilization
+100289,3,Forecast Consumption %,ForecastConsumptionPct,94.3%,0.021450204716080754,2.1450204716080754,Raises predicted utilization
+100290,1,Forecast Consumption %,ForecastConsumptionPct,82.6%,0.016733493819126522,1.6733493819126521,Raises predicted utilization
+100290,2,National Office Forecast,NOForecast,"1,771,000",0.01343011104528235,1.3430111045282351,Raises predicted utilization
+100290,3,Remaining Budget,RemainingBudget,"304,955",0.005124307667781235,0.5124307667781235,Raises predicted utilization
+100291,1,National Office Forecast,NOForecast,"1,268,000",0.014538341914543266,1.4538341914543265,Raises predicted utilization
+100291,2,Spend Change %,SpendChangePct,-8.9%,-0.009900556915953625,-0.9900556915953626,Lowers predicted utilization
+100291,3,Remaining Budget,RemainingBudget,"310,590",0.007930319081056491,0.7930319081056492,Raises predicted utilization
+100292,1,Prior Period Spend,PriorPeriodSpend,"49,339",-0.029868698837260566,-2.9868698837260563,Lowers predicted utilization
+100292,2,Remaining Budget,RemainingBudget,"42,869",0.026609640986542168,2.6609640986542167,Raises predicted utilization
+100292,3,Burn Rate Index,BurnRateIndex,1.11x,0.02294392837021395,2.294392837021395,Raises predicted utilization
+100299,1,Forecast Consumption %,ForecastConsumptionPct,83.2%,0.01901236967860376,1.9012369678603762,Raises predicted utilization
+100299,2,National Office Forecast,NOForecast,"1,781,000",0.012173373583842717,1.2173373583842717,Raises predicted utilization
+100299,3,Burn Rate Index,BurnRateIndex,1.00x,0.010300321972343277,1.0300321972343276,Raises predicted utilization
+100302,1,Current Period Spend,PeriodSpend,"112,404",-0.025603923720012634,-2.5603923720012634,Lowers predicted utilization
+100302,2,Forecast Consumption %,ForecastConsumptionPct,74.6%,-0.018785302341125607,-1.8785302341125607,Lowers predicted utilization
+100302,3,Burn Rate Index,BurnRateIndex,0.90x,-0.01700503297949889,-1.700503297949889,Lowers predicted utilization
+100303,1,Forecast Consumption %,ForecastConsumptionPct,68.6%,-0.04874943025401414,-4.874943025401414,Lowers predicted utilization
+100303,2,Prior Period Spend,PriorPeriodSpend,"55,124",-0.02836278181812157,-2.836278181812157,Lowers predicted utilization
+100303,3,Burn Rate Index,BurnRateIndex,0.83x,-0.022569388245622986,-2.2569388245622988,Lowers predicted utilization
+100304,1,Prior Period Spend,PriorPeriodSpend,"44,379",-0.029370295601354138,-2.937029560135414,Lowers predicted utilization
+100304,2,Burn Rate Index,BurnRateIndex,1.12x,0.028595455197877873,2.8595455197877873,Raises predicted utilization
+100304,3,Budget Utilization,BudgetUtilization,93.5%,0.022955487163468468,2.295548716346847,Raises predicted utilization
+100306,1,Forecast Consumption %,ForecastConsumptionPct,61.1%,-0.05924976652024927,-5.924976652024927,Lowers predicted utilization
+100306,2,Burn Rate Index,BurnRateIndex,0.74x,-0.023705680578467336,-2.3705680578467336,Lowers predicted utilization
+100306,3,Budget Utilization,BudgetUtilization,61.4%,-0.019652384050425912,-1.9652384050425913,Lowers predicted utilization
+100309,1,Current Period Spend,PeriodSpend,"519,993",0.04508734172336038,4.508734172336038,Raises predicted utilization
+100309,2,Remaining Budget,RemainingBudget,"1,215,529",-0.020653199819109666,-2.0653199819109664,Lowers predicted utilization
+100309,3,National Office Forecast,NOForecast,"5,038,000",-0.015420910630818034,-1.5420910630818034,Lowers predicted utilization
+100312,1,Current Period Spend,PeriodSpend,"78,807",-0.01862102289520729,-1.862102289520729,Lowers predicted utilization
+100312,2,Remaining Budget,RemainingBudget,"166,215",0.018026762675350555,1.8026762675350554,Raises predicted utilization
+100312,3,Forecast Consumption %,ForecastConsumptionPct,83.4%,0.017029364979051935,1.7029364979051935,Raises predicted utilization
+100314,1,Current Period Spend,PeriodSpend,"534,798",0.0469338015590146,4.69338015590146,Raises predicted utilization
+100314,2,Prior Period Spend,PriorPeriodSpend,"447,288",0.020319322109196028,2.031932210919603,Raises predicted utilization
+100314,3,National Office Forecast,NOForecast,"4,436,000",-0.010805352958134886,-1.0805352958134886,Lowers predicted utilization
+100316,1,Forecast Consumption %,ForecastConsumptionPct,69.3%,-0.03710412700299841,-3.7104127002998406,Lowers predicted utilization
+100316,2,Burn Rate Index,BurnRateIndex,0.84x,-0.01763634224367405,-1.7636342243674048,Lowers predicted utilization
+100316,3,Budget Utilization,BudgetUtilization,69.7%,-0.0157108442708825,-1.5710844270882498,Lowers predicted utilization
+100317,1,Forecast Consumption %,ForecastConsumptionPct,85.2%,0.019616350917329484,1.9616350917329484,Raises predicted utilization
+100317,2,Burn Rate Index,BurnRateIndex,1.01x,0.01158079373506983,1.158079373506983,Raises predicted utilization
+100317,3,Budget Utilization,BudgetUtilization,84.0%,0.00980651081280413,0.980651081280413,Raises predicted utilization
+100319,1,Current Period Spend,PeriodSpend,"425,229",0.03305863061202812,3.305863061202812,Raises predicted utilization
+100319,2,Remaining Budget,RemainingBudget,"1,290,529",-0.02214107111878255,-2.2141071118782554,Lowers predicted utilization
+100319,3,National Office Forecast,NOForecast,"4,851,000",-0.017945141363526408,-1.794514136352641,Lowers predicted utilization
+100323,1,Current Period Spend,PeriodSpend,"859,817",0.02852870272434615,2.8528702724346147,Raises predicted utilization
+100323,2,Burn Rate Index,BurnRateIndex,1.17x,0.02752754413708966,2.752754413708966,Raises predicted utilization
+100323,3,Budget Utilization,BudgetUtilization,97.9%,0.02501471844149947,2.5014718441499473,Raises predicted utilization
+100327,1,Forecast Consumption %,ForecastConsumptionPct,71.8%,-0.035239178115212676,-3.5239178115212675,Lowers predicted utilization
+100327,2,Burn Rate Index,BurnRateIndex,0.87x,-0.017371229449777606,-1.7371229449777605,Lowers predicted utilization
+100327,3,Budget Utilization,BudgetUtilization,72.9%,-0.012511637440244954,-1.2511637440244954,Lowers predicted utilization
+100329,1,Current Period Spend,PeriodSpend,"72,444",-0.027657026026638477,-2.765702602663848,Lowers predicted utilization
+100329,2,Prior Period Spend,PriorPeriodSpend,"76,255",-0.014799367691681475,-1.4799367691681475,Lowers predicted utilization
+100329,3,Remaining Budget,RemainingBudget,"229,156",0.00895421927660199,0.8954219276601991,Raises predicted utilization
+100330,1,Forecast Consumption %,ForecastConsumptionPct,72.8%,-0.03593280801169105,-3.593280801169105,Lowers predicted utilization
+100330,2,Current Period Spend,PeriodSpend,"105,507",-0.019901675124327216,-1.9901675124327216,Lowers predicted utilization
+100330,3,Prior Period Spend,PriorPeriodSpend,"81,920",-0.01725667712116869,-1.725667712116869,Lowers predicted utilization
+100331,1,Burn Rate Index,BurnRateIndex,1.13x,0.029485633907579026,2.9485633907579025,Raises predicted utilization
+100331,2,Budget Utilization,BudgetUtilization,94.1%,0.02381452642813269,2.381452642813269,Raises predicted utilization
+100331,3,Forecast Consumption %,ForecastConsumptionPct,93.9%,0.02179183157243572,2.179183157243572,Raises predicted utilization
+100334,1,Prior Period Spend,PriorPeriodSpend,"61,370",-0.023936799414958944,-2.3936799414958942,Lowers predicted utilization
+100334,2,Forecast Consumption %,ForecastConsumptionPct,91.0%,0.02007473869398903,2.007473869398903,Raises predicted utilization
+100334,3,Burn Rate Index,BurnRateIndex,1.09x,0.017453832302752853,1.7453832302752854,Raises predicted utilization
+100336,1,Forecast Consumption %,ForecastConsumptionPct,67.2%,-0.04944850545474312,-4.944850545474313,Lowers predicted utilization
+100336,2,Prior Period Spend,PriorPeriodSpend,"41,008",-0.038650419442777834,-3.8650419442777832,Lowers predicted utilization
+100336,3,Burn Rate Index,BurnRateIndex,0.81x,-0.022775222246861678,-2.2775222246861677,Lowers predicted utilization
+100337,1,Current Period Spend,PeriodSpend,"107,988",-0.02487456216878842,-2.487456216878842,Lowers predicted utilization
+100337,2,Prior Period Spend,PriorPeriodSpend,"103,680",-0.014554951385980128,-1.4554951385980128,Lowers predicted utilization
+100337,3,Remaining Budget,RemainingBudget,"328,149",-0.010303335854675902,-1.0303335854675901,Lowers predicted utilization
+100340,1,Remaining Budget,RemainingBudget,"76,815",0.03056546385708018,3.056546385708018,Raises predicted utilization
+100340,2,Burn Rate Index,BurnRateIndex,1.14x,0.027643880532596022,2.7643880532596024,Raises predicted utilization
+100340,3,Forecast Consumption %,ForecastConsumptionPct,95.4%,0.025416157282841363,2.5416157282841363,Raises predicted utilization
+100343,1,Current Period Spend,PeriodSpend,"354,947",0.03229929157786778,3.229929157786778,Raises predicted utilization
+100343,2,Prior Period Spend,PriorPeriodSpend,"447,875",0.019071743788406124,1.9071743788406124,Raises predicted utilization
+100343,3,National Office Forecast,NOForecast,"4,636,000",-0.017012620530759474,-1.7012620530759475,Lowers predicted utilization
+100344,1,Remaining Budget,RemainingBudget,"56,151",0.032049805972059475,3.2049805972059477,Raises predicted utilization
+100344,2,Burn Rate Index,BurnRateIndex,1.16x,0.03194069570576089,3.1940695705760893,Raises predicted utilization
+100344,3,Budget Utilization,BudgetUtilization,96.7%,0.024405563422595318,2.4405563422595318,Raises predicted utilization
+100345,1,Burn Rate Index,BurnRateIndex,1.13x,0.02944211032881147,2.9442110328811473,Raises predicted utilization
+100345,2,Remaining Budget,RemainingBudget,"81,014",0.024883843400951875,2.4883843400951875,Raises predicted utilization
+100345,3,Budget Utilization,BudgetUtilization,94.1%,0.023124680620155498,2.31246806201555,Raises predicted utilization
+100348,1,Forecast Consumption %,ForecastConsumptionPct,89.7%,0.021413759386859382,2.1413759386859383,Raises predicted utilization
+100348,2,Remaining Budget,RemainingBudget,"183,244",0.0192773390193598,1.92773390193598,Raises predicted utilization
+100348,3,Burn Rate Index,BurnRateIndex,1.08x,0.016056006980215424,1.6056006980215425,Raises predicted utilization
+100352,1,Current Period Spend,PeriodSpend,"629,686",0.032542260177178664,3.2542260177178663,Raises predicted utilization
+100352,2,Prior Period Spend,PriorPeriodSpend,"752,568",0.02268113981448937,2.2681139814489373,Raises predicted utilization
+100352,3,Burn Rate Index,BurnRateIndex,1.10x,0.020539706277949845,2.0539706277949845,Raises predicted utilization
+100355,1,Burn Rate Index,BurnRateIndex,1.17x,0.03328042892126594,3.328042892126594,Raises predicted utilization
+100355,2,Forecast Consumption %,ForecastConsumptionPct,100.1%,0.02876354149421732,2.876354149421732,Raises predicted utilization
+100355,3,Budget Utilization,BudgetUtilization,97.7%,0.026627092024466052,2.6627092024466053,Raises predicted utilization
+100358,1,Prior Period Spend,PriorPeriodSpend,"631,538",0.03413198413233139,3.413198413233139,Raises predicted utilization
+100358,2,National Office Forecast,NOForecast,"5,526,000",-0.01778868728658318,-1.7788687286583178,Lowers predicted utilization
+100358,3,Remaining Budget,RemainingBudget,"1,305,599",-0.014872789202342678,-1.4872789202342678,Lowers predicted utilization
+100364,1,Forecast Consumption %,ForecastConsumptionPct,66.0%,-0.05151497640575709,-5.151497640575709,Lowers predicted utilization
+100364,2,Burn Rate Index,BurnRateIndex,0.80x,-0.023787463988329715,-2.3787463988329716,Lowers predicted utilization
+100364,3,Budget Utilization,BudgetUtilization,66.3%,-0.020785124604192424,-2.078512460419242,Lowers predicted utilization
+100366,1,Current Period Spend,PeriodSpend,"111,744",-0.025603696192971107,-2.5603696192971106,Lowers predicted utilization
+100366,2,Burn Rate Index,BurnRateIndex,0.89x,-0.01706012281335191,-1.706012281335191,Lowers predicted utilization
+100366,3,Forecast Consumption %,ForecastConsumptionPct,74.1%,-0.016864228509306654,-1.6864228509306654,Lowers predicted utilization
+100368,1,Forecast Consumption %,ForecastConsumptionPct,82.4%,0.017619210189113478,1.761921018911348,Raises predicted utilization
+100368,2,Current Period Spend,PeriodSpend,"58,968",-0.017195747219599884,-1.7195747219599884,Lowers predicted utilization
+100368,3,Remaining Budget,RemainingBudget,"122,025",0.016087919912370217,1.6087919912370217,Raises predicted utilization
+100369,1,Prior Period Spend,PriorPeriodSpend,"57,848",-0.02506917434184312,-2.506917434184312,Lowers predicted utilization
+100369,2,Current Period Spend,PeriodSpend,"45,422",-0.02047898389931512,-2.047898389931512,Lowers predicted utilization
+100369,3,Forecast Consumption %,ForecastConsumptionPct,84.6%,0.018406938897842295,1.8406938897842295,Raises predicted utilization
+100370,1,Forecast Consumption %,ForecastConsumptionPct,84.7%,0.017997879916431155,1.7997879916431154,Raises predicted utilization
+100370,2,National Office Forecast,NOForecast,"1,885,000",0.013723454415463724,1.3723454415463723,Raises predicted utilization
+100370,3,Burn Rate Index,BurnRateIndex,1.01x,0.010888199571407787,1.0888199571407786,Raises predicted utilization
+100371,1,Forecast Consumption %,ForecastConsumptionPct,70.9%,-0.041044111678361236,-4.1044111678361235,Lowers predicted utilization
+100371,2,Current Period Spend,PeriodSpend,"74,587",-0.030151934538296545,-3.0151934538296543,Lowers predicted utilization
+100371,3,Burn Rate Index,BurnRateIndex,0.84x,-0.017051475884405847,-1.7051475884405847,Lowers predicted utilization
+100372,1,Remaining Budget,RemainingBudget,"500,662",-0.007808949696374015,-0.7808949696374015,Lowers predicted utilization
+100372,2,Prior Period Spend,PriorPeriodSpend,"145,579",-0.006865363915807734,-0.6865363915807734,Lowers predicted utilization
+100372,3,Budget Utilization,BudgetUtilization,78.0%,-0.0068334813691879135,-0.6833481369187914,Lowers predicted utilization
+100378,1,Forecast Consumption %,ForecastConsumptionPct,64.3%,-0.061346665095166335,-6.1346665095166335,Lowers predicted utilization
+100378,2,Burn Rate Index,BurnRateIndex,0.77x,-0.02243964373574536,-2.243964373574536,Lowers predicted utilization
+100378,3,Budget Utilization,BudgetUtilization,64.3%,-0.02136864062110396,-2.136864062110396,Lowers predicted utilization
+100379,1,Current Period Spend,PeriodSpend,"109,490",-0.016368099522739012,-1.6368099522739012,Lowers predicted utilization
+100379,2,Remaining Budget,RemainingBudget,"189,304",0.014300687136958258,1.4300687136958259,Raises predicted utilization
+100379,3,National Office Forecast,NOForecast,"884,000",0.008066155344225008,0.8066155344225008,Raises predicted utilization
+100381,1,Prior Period Spend,PriorPeriodSpend,"36,351",-0.03126317135288551,-3.1263171352885513,Lowers predicted utilization
+100381,2,Forecast Consumption %,ForecastConsumptionPct,99.8%,0.03077748531029834,3.077748531029834,Raises predicted utilization
+100381,3,Burn Rate Index,BurnRateIndex,1.19x,0.030392150850633615,3.0392150850633617,Raises predicted utilization
+100383,1,Forecast Consumption %,ForecastConsumptionPct,88.1%,0.020408842578230748,2.0408842578230746,Raises predicted utilization
+100383,2,Budget Utilization,BudgetUtilization,89.3%,0.015624164703592514,1.5624164703592514,Raises predicted utilization
+100383,3,Burn Rate Index,BurnRateIndex,1.07x,0.01507751319851683,1.507751319851683,Raises predicted utilization
+100386,1,Burn Rate Index,BurnRateIndex,1.11x,0.02264775468131637,2.264775468131637,Raises predicted utilization
+100386,2,Budget Utilization,BudgetUtilization,92.1%,0.021846612222731158,2.1846612222731157,Raises predicted utilization
+100386,3,Forecast Consumption %,ForecastConsumptionPct,91.3%,0.01719837366374119,1.719837366374119,Raises predicted utilization
+100387,1,Burn Rate Index,BurnRateIndex,1.15x,0.02585513127303454,2.5855131273034537,Raises predicted utilization
+100387,2,Forecast Consumption %,ForecastConsumptionPct,95.5%,0.02153016448722871,2.153016448722871,Raises predicted utilization
+100387,3,Budget Utilization,BudgetUtilization,96.2%,0.021054206010923792,2.105420601092379,Raises predicted utilization
+100388,1,Current Period Spend,PeriodSpend,"117,314",-0.018575071236739724,-1.8575071236739724,Lowers predicted utilization
+100388,2,Forecast Consumption %,ForecastConsumptionPct,86.2%,0.016881937521096818,1.6881937521096817,Raises predicted utilization
+100388,3,Prior Period Spend,PriorPeriodSpend,"318,400",0.014184032224824188,1.4184032224824188,Raises predicted utilization
+100390,1,National Office Forecast,NOForecast,"4,200,000",-0.02116238547045661,-2.116238547045661,Lowers predicted utilization
+100390,2,Forecast Consumption %,ForecastConsumptionPct,75.5%,-0.01522733975698011,-1.522733975698011,Lowers predicted utilization
+100390,3,Remaining Budget,RemainingBudget,"989,184",-0.01329566190821753,-1.3295661908217529,Lowers predicted utilization
+100391,1,Burn Rate Index,BurnRateIndex,1.11x,0.02362976276966406,2.362976276966406,Raises predicted utilization
+100391,2,Budget Utilization,BudgetUtilization,92.4%,0.021251199515241,2.1251199515241,Raises predicted utilization
+100391,3,Forecast Consumption %,ForecastConsumptionPct,94.1%,0.01988110930261497,1.988110930261497,Raises predicted utilization
+100392,1,Current Period Spend,PeriodSpend,"654,806",0.03481608712501421,3.481608712501421,Raises predicted utilization
+100392,2,Forecast Consumption %,ForecastConsumptionPct,88.8%,0.018998733522498135,1.8998733522498135,Raises predicted utilization
+100392,3,Burn Rate Index,BurnRateIndex,1.05x,0.015785357458312717,1.5785357458312717,Raises predicted utilization
+100395,1,Current Period Spend,PeriodSpend,"545,693",0.043500607003331936,4.350060700333193,Raises predicted utilization
+100395,2,Prior Period Spend,PriorPeriodSpend,"784,530",0.03738090855929286,3.738090855929286,Raises predicted utilization
+100395,3,Burn Rate Index,BurnRateIndex,0.89x,-0.0155245207568854,-1.55245207568854,Lowers predicted utilization
+100397,1,Forecast Consumption %,ForecastConsumptionPct,82.7%,0.01932516395173522,1.932516395173522,Raises predicted utilization
+100397,2,Budget Utilization,BudgetUtilization,81.6%,-0.009184045638973284,-0.9184045638973284,Lowers predicted utilization
+100397,3,Burn Rate Index,BurnRateIndex,0.98x,-0.00615612796439224,-0.615612796439224,Lowers predicted utilization
+100398,1,Current Period Spend,PeriodSpend,"91,048",-0.03019966604428492,-3.019966604428492,Lowers predicted utilization
+100398,2,Remaining Budget,RemainingBudget,"421,228",-0.009298088243630735,-0.9298088243630734,Lowers predicted utilization
+100398,3,Budget Utilization,BudgetUtilization,78.7%,-0.008004963581857037,-0.8004963581857036,Lowers predicted utilization
+100399,1,Forecast Consumption %,ForecastConsumptionPct,71.8%,-0.037454859284575294,-3.7454859284575295,Lowers predicted utilization
+100399,2,Remaining Budget,RemainingBudget,"1,241,972",-0.022418464423633145,-2.2418464423633147,Lowers predicted utilization
+100399,3,Current Period Spend,PeriodSpend,"402,023",0.0221631456101276,2.21631456101276,Raises predicted utilization
+100401,1,Forecast Consumption %,ForecastConsumptionPct,60.7%,-0.05935807307279127,-5.935807307279127,Lowers predicted utilization
+100401,2,Burn Rate Index,BurnRateIndex,0.74x,-0.022929659323342337,-2.2929659323342335,Lowers predicted utilization
+100401,3,Budget Utilization,BudgetUtilization,61.3%,-0.020504786621732364,-2.0504786621732363,Lowers predicted utilization
+100402,1,Forecast Consumption %,ForecastConsumptionPct,65.5%,-0.04498602762590402,-4.498602762590402,Lowers predicted utilization
+100402,2,Burn Rate Index,BurnRateIndex,0.81x,-0.018944136024275922,-1.8944136024275922,Lowers predicted utilization
+100402,3,Current Period Spend,PeriodSpend,"66,297",-0.014468554290260154,-1.4468554290260154,Lowers predicted utilization
+100404,1,Current Period Spend,PeriodSpend,"1,186,962",0.04241096808881278,4.241096808881277,Raises predicted utilization
+100404,2,Forecast Consumption %,ForecastConsumptionPct,81.2%,0.0202804986536729,2.02804986536729,Raises predicted utilization
+100404,3,National Office Forecast,NOForecast,"4,435,000",-0.01278677971341706,-1.278677971341706,Lowers predicted utilization
+100407,1,Forecast Consumption %,ForecastConsumptionPct,87.2%,0.017835107798157716,1.7835107798157717,Raises predicted utilization
+100407,2,Burn Rate Index,BurnRateIndex,1.07x,0.015724333393406367,1.5724333393406367,Raises predicted utilization
+100407,3,Budget Utilization,BudgetUtilization,89.1%,0.015287123723235247,1.5287123723235247,Raises predicted utilization
+100409,1,Burn Rate Index,BurnRateIndex,1.10x,0.024523679610876068,2.452367961087607,Raises predicted utilization
+100409,2,Forecast Consumption %,ForecastConsumptionPct,91.3%,0.02191814371191473,2.191814371191473,Raises predicted utilization
+100409,3,Budget Utilization,BudgetUtilization,92.0%,0.0193489602453464,1.93489602453464,Raises predicted utilization
+100410,1,Burn Rate Index,BurnRateIndex,1.11x,0.030251829018214264,3.0251829018214265,Raises predicted utilization
+100410,2,Budget Utilization,BudgetUtilization,92.5%,0.022918655145915342,2.2918655145915343,Raises predicted utilization
+100410,3,Forecast Consumption %,ForecastConsumptionPct,92.9%,0.020941530250803194,2.0941530250803195,Raises predicted utilization
+100411,1,Prior Period Spend,PriorPeriodSpend,"62,990",-0.024568230218442774,-2.4568230218442775,Lowers predicted utilization
+100411,2,Current Period Spend,PeriodSpend,"86,777",-0.01745799264678107,-1.745799264678107,Lowers predicted utilization
+100411,3,Remaining Budget,RemainingBudget,"170,165",0.014388473478932467,1.4388473478932466,Raises predicted utilization
+100413,1,Current Period Spend,PeriodSpend,"473,426",0.04713850263683487,4.7138502636834865,Raises predicted utilization
+100413,2,Prior Period Spend,PriorPeriodSpend,"498,084",0.03513878780924596,3.513878780924596,Raises predicted utilization
+100413,3,National Office Forecast,NOForecast,"4,731,000",-0.012602227312229868,-1.2602227312229868,Lowers predicted utilization
+100415,1,Forecast Consumption %,ForecastConsumptionPct,88.4%,0.020090908473774864,2.0090908473774864,Raises predicted utilization
+100415,2,Burn Rate Index,BurnRateIndex,1.07x,0.01696995263333164,1.696995263333164,Raises predicted utilization
+100415,3,Budget Utilization,BudgetUtilization,88.9%,0.015171841299824528,1.517184129982453,Raises predicted utilization
+100416,1,Forecast Consumption %,ForecastConsumptionPct,85.6%,0.019642819343745937,1.9642819343745936,Raises predicted utilization
+100416,2,Burn Rate Index,BurnRateIndex,1.02x,0.014585695966066231,1.4585695966066232,Raises predicted utilization
+100416,3,Budget Utilization,BudgetUtilization,85.1%,0.013544724417287752,1.3544724417287752,Raises predicted utilization
+100420,1,Current Period Spend,PeriodSpend,"526,482",0.04661722624367286,4.661722624367286,Raises predicted utilization
+100420,2,Prior Period Spend,PriorPeriodSpend,"932,040",0.03807215059754759,3.8072150597547587,Raises predicted utilization
+100420,3,Remaining Budget,RemainingBudget,"1,083,771",-0.012883930199911067,-1.2883930199911067,Lowers predicted utilization
+100423,1,Forecast Consumption %,ForecastConsumptionPct,85.8%,0.01962043339275961,1.9620433392759609,Raises predicted utilization
+100423,2,National Office Forecast,NOForecast,"1,446,000",0.012666592863915992,1.266659286391599,Raises predicted utilization
+100423,3,Burn Rate Index,BurnRateIndex,1.00x,0.010538076773778611,1.053807677377861,Raises predicted utilization
+100426,1,Current Period Spend,PeriodSpend,"880,620",0.043468630902939454,4.346863090293946,Raises predicted utilization
+100426,2,Remaining Budget,RemainingBudget,"1,252,222",-0.0195562370041331,-1.9556237004133101,Lowers predicted utilization
+100426,3,National Office Forecast,NOForecast,"5,455,000",-0.01601994204959328,-1.6019942049593279,Lowers predicted utilization
+100431,1,Forecast Consumption %,ForecastConsumptionPct,65.3%,-0.05747946252680965,-5.747946252680966,Lowers predicted utilization
+100431,2,Remaining Budget,RemainingBudget,"1,278,490",-0.023473434863649747,-2.3473434863649745,Lowers predicted utilization
+100431,3,Budget Utilization,BudgetUtilization,64.4%,-0.02135685226674602,-2.135685226674602,Lowers predicted utilization
+100432,1,Forecast Consumption %,ForecastConsumptionPct,83.2%,0.01997618408285345,1.997618408285345,Raises predicted utilization
+100432,2,Remaining Budget,RemainingBudget,"125,982",0.01716551213696008,1.716551213696008,Raises predicted utilization
+100432,3,Current Period Spend,PeriodSpend,"80,900",-0.016274577367029325,-1.6274577367029326,Lowers predicted utilization
+100433,1,Forecast Consumption %,ForecastConsumptionPct,64.3%,-0.06367764460992031,-6.367764460992031,Lowers predicted utilization
+100433,2,Burn Rate Index,BurnRateIndex,0.78x,-0.023010776610010625,-2.3010776610010626,Lowers predicted utilization
+100433,3,Budget Utilization,BudgetUtilization,65.2%,-0.020704168763505705,-2.0704168763505706,Lowers predicted utilization
+100435,1,Forecast Consumption %,ForecastConsumptionPct,85.6%,0.020342402440515817,2.0342402440515817,Raises predicted utilization
+100435,2,Burn Rate Index,BurnRateIndex,1.03x,0.012238549568567762,1.2238549568567763,Raises predicted utilization
+100435,3,Budget Utilization,BudgetUtilization,86.0%,0.012096184019380625,1.2096184019380625,Raises predicted utilization
+100436,1,Forecast Consumption %,ForecastConsumptionPct,83.6%,0.016367845170820308,1.6367845170820308,Raises predicted utilization
+100436,2,Current Period Spend,PeriodSpend,"104,346",-0.012882774492684927,-1.2882774492684927,Lowers predicted utilization
+100436,3,Spend Change %,SpendChangePct,-13.4%,-0.011681260565904697,-1.1681260565904696,Lowers predicted utilization
+100438,1,Current Period Spend,PeriodSpend,"815,778",0.037910770484305106,3.7910770484305107,Raises predicted utilization
+100438,2,Prior Period Spend,PriorPeriodSpend,"712,253",0.030852747796922923,3.085274779692292,Raises predicted utilization
+100438,3,Forecast Consumption %,ForecastConsumptionPct,82.8%,0.016818323656899014,1.6818323656899015,Raises predicted utilization
+100442,1,Burn Rate Index,BurnRateIndex,1.10x,0.023470316770916985,2.3470316770916986,Raises predicted utilization
+100442,2,Forecast Consumption %,ForecastConsumptionPct,89.5%,0.020705344983460165,2.0705344983460163,Raises predicted utilization
+100442,3,Remaining Budget,RemainingBudget,"86,413",0.019267800555278592,1.9267800555278591,Raises predicted utilization
+100443,1,Prior Period Spend,PriorPeriodSpend,"542,881",0.034108702389175606,3.4108702389175605,Raises predicted utilization
+100443,2,National Office Forecast,NOForecast,"5,195,000",-0.01866214211581122,-1.8662142115811222,Lowers predicted utilization
+100443,3,Remaining Budget,RemainingBudget,"1,087,477",-0.013255228633603068,-1.325522863360307,Lowers predicted utilization
+100444,1,National Office Forecast,NOForecast,"5,569,000",-0.019286556444427446,-1.9286556444427445,Lowers predicted utilization
+100444,2,Remaining Budget,RemainingBudget,"786,553",-0.013894672639445542,-1.3894672639445542,Lowers predicted utilization
+100444,3,Forecast Consumption %,ForecastConsumptionPct,84.3%,0.01308930913158311,1.308930913158311,Raises predicted utilization
+100447,1,National Office Forecast,NOForecast,"6,068,000",-0.019253284665582838,-1.9253284665582837,Lowers predicted utilization
+100447,2,Current Period Spend,PeriodSpend,"335,536",0.016406614550416105,1.6406614550416105,Raises predicted utilization
+100447,3,Burn Rate Index,BurnRateIndex,1.07x,0.015261886699868173,1.5261886699868172,Raises predicted utilization

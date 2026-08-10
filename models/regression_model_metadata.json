@@ -1,0 +1,61 @@
+{
+    "target": "YearEndUtilization",
+    "observation_period": "P10",
+    "train_years": [
+        2022,
+        2023,
+        2024
+    ],
+    "test_year": 2025,
+    "numeric_features": [
+        "EffectiveBudget",
+        "ActualSpendYTD",
+        "BudgetUtilization",
+        "RemainingBudget",
+        "NOForecast",
+        "ForecastVariance",
+        "ForecastVariancePct",
+        "BudgetRevisionPct",
+        "PeriodSpend",
+        "PriorPeriodSpend",
+        "AvgMonthlySpend",
+        "SpendChangePct",
+        "ForecastConsumptionPct",
+        "BurnRateIndex",
+        "ProjectAgeYears",
+        "ProjectDuration",
+        "ProjectProgressPct"
+    ],
+    "categorical_features": [
+        "RegionName",
+        "ContextName",
+        "FundingType",
+        "ProgramName",
+        "SectorName"
+    ],
+    "feature_columns": [
+        "EffectiveBudget",
+        "ActualSpendYTD",
+        "BudgetUtilization",
+        "RemainingBudget",
+        "NOForecast",
+        "ForecastVariance",
+        "ForecastVariancePct",
+        "BudgetRevisionPct",
+        "PeriodSpend",
+        "PriorPeriodSpend",
+        "AvgMonthlySpend",
+        "SpendChangePct",
+        "ForecastConsumptionPct",
+        "BurnRateIndex",
+        "ProjectAgeYears",
+        "ProjectDuration",
+        "ProjectProgressPct",
+        "RegionName",
+        "ContextName",
+        "FundingType",
+        "ProgramName",
+        "SectorName"
+    ],
+    "best_model": "Gradient Boosting"
+}
